@@ -170,8 +170,9 @@ function stop(s, i){
   const notes = devHtml(s);
   const whybox = (s.why || s.dev) ? `<div class="whybox">${why}${notes}</div>` : "";
   const img = mediaUrl(s.img);
+  const sheet = s.worksheet ? `<p class="worksheet"><a href="${esc(mediaUrl(s.worksheet))}" download>Download worksheet</a></p>` : "";
   return `<section class="stop"><div class="dot">${i + 1}</div><div class="lane">${esc(s.lane)}</div>
-    <div class="box${img ? "" : " noimg"}"><div class="txt"><h2 data-ed="${s.id}|name">${esc(s.name)}</h2>${whybox}<p class="what" data-ed="${s.id}|what">${esc(s.desc || s.what || "")}</p>${sup}</div>${img ? `<img src="${esc(img)}" alt="${esc(s.name)}" loading="lazy">` : ""}</div></section>`;
+    <div class="box${img ? "" : " noimg"}"><div class="txt"><h2 data-ed="${s.id}|name">${esc(s.name)}</h2>${whybox}<p class="what" data-ed="${s.id}|what">${esc(s.desc || s.what || "")}</p>${sup}${sheet}</div>${img ? `<img src="${esc(img)}" alt="${esc(s.name)}" loading="lazy">` : ""}</div></section>`;
 }
 
 function setAges(html){ const n = $("#ages"); if (n) n.innerHTML = html || ""; }

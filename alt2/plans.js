@@ -3118,7 +3118,8 @@ window.HYGIENE=[
      "White paper squares (about ½ inch)",
      "Wet glue or glue sticks"
     ],
-    "img": "../media/activities/hygiene/fours_craft2.webp"
+    "img": "../media/activities/hygiene/fours_craft2.webp",
+    "worksheet": "../media/activities/hygiene/fours-hygiene-opposites.pdf"
    },
    {
     "name": "Cotton Ball Tooth",

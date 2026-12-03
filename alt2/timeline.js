@@ -13,14 +13,16 @@ const THEMES = [
   {slug:"fall-seasonal-changes", month:"Fall", theme:"Fall Seasonal Changes", letter:"Kk", icon:"🍁", week:10, kind:"seasonal"},
   {slug:"my-family", month:"More Themes", theme:"My Family", letter:"Oo", icon:"👨‍👩‍👧", week:11, kind:"family"},
   {slug:"wild-animals-vs-pets", month:"More Themes", theme:"Wild Animals vs. Pets", letter:"Nn", icon:"🦁", week:12, kind:"wild"},
-  {slug:"personal-hygiene", month:"More Themes", theme:"Personal Hygiene", letter:"Mm", icon:"🧼", week:13, kind:"hygiene"}
+  {slug:"personal-hygiene", month:"More Themes", theme:"Personal Hygiene", letter:"Mm", icon:"🧼", week:13, kind:"hygiene"},
+  {slug:"being-thankful", month:"More Themes", theme:"Being Thankful", letter:"Nn", icon:"🦃", week:14, kind:"thankful"},
+  {slug:"seasonal-changes-winter", month:"More Themes", theme:"Seasonal Changes - Winter", letter:"Pp", icon:"❄️", week:15, kind:"winter"}
 ];
 const OLD_ROOT = /^(director|tour|grows|readiness|week|parent|today|plan|pplan|fridge)(\/|$)/;
 const devHtml = s => s.dev ? `<ul class="dev">${AREAS.filter(([k]) => s.dev[k]).map(([k, l]) => `<li class="d-${k}"><b>${l}</b> <span data-ed="${s.id}|dev-${k}">${esc(s.dev[k])}</span></li>`).join("")}</ul>` : "";
 const esc = s => String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fallPlans = () => window.FALL || [];
 const seasonalPlans = () => window.FALL_SEASONAL || [];
-const KIND_PLANS = {family: () => window.MY_FAMILY || [], wild: () => window.WILD_PETS || [], hygiene: () => window.HYGIENE || []};
+const KIND_PLANS = {family: () => window.MY_FAMILY || [], wild: () => window.WILD_PETS || [], hygiene: () => window.HYGIENE || [], thankful: () => window.THANKFUL || [], winter: () => window.WINTER || []};
 function letterPair(raw){
   const letters = String(raw || "").replace(/[^A-Za-z]/g, "");
   if (!letters) return {upper:"", lower:"", html:"", text:""};

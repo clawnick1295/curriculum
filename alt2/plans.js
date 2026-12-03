@@ -3210,3 +3210,643 @@ window.HYGIENE=[
   ]
  }
 ];
+
+/* Being Thankful (week 14): from Amy's 12/3/2026 PDFs, wording copied as written */
+window.THANKFUL=[
+ {
+  "id": "thank-ones",
+  "age": "Ones",
+  "ageId": "ones",
+  "theme": "Being Thankful",
+  "short": "Being Thankful",
+  "letter": "Nn",
+  "overview": "",
+  "circle": "Teachers open by singing a gathering song, then lead the fingerplay \"Two Little Hands\". Teachers then read book of the week, Thank You, Bear by Greg Foley, pointing to Bear and Mouse and naming them, patting the thank-you pages and saying \"thank you,\" and letting children touch the book. Teachers pass items around to the children- small stuffed animal, a soft blanket square, a photo of a classroom friend, a cup. For each item, teachers hold it up, name it, and say, \"Thank you for the bear!\" while hugging it, then hand it to a child to hold, pat, or mouth. Teachers do the same words and movements with every item, and pause after each one so children can reach, smile, or make a sound. Teachers close with the thank-you song and a wave goodbye. Book of the week: Thank You, Bear by Greg Foley",
+  "letterPlan": "Activity Name: Nest Building for Nn Supplies: A shallow basket or plastic tub, shredded paper or tissue paper strips, a laminated picture of a bird's nest, a laminated uppercase \"N\" and lowercase \"n\" card, and the stuffed animal from the sensory bin. Description: Teachers set the tub in the middle of the circle with the letter \"Nn\" card taped to the front. Children help tear or drop shredded paper into the tub to build a nest for the stuffed animal, one piece at a time. As each piece goes in, the teacher says \"N is for nest — nnnn!\" and holds up the letter card. When the nest is full, the teacher tucks the stuffed animal in and everyone says \"Nnnn... nest!\" together.",
+  "objectives": [
+   "Emotional Functioning: Conveys emotions and adjusts expressions in response to familiar adults. Thankfulness: children read the teacher's smile and \"Thank you!\" and respond back. Sense of Identity and Belonging: Responds positively to and expects patterned routines and rituals. Thankfulness: the same thank-you song and bag-passing each day become a ritual children anticipate and join. Vocabulary: Builds vocabulary through repeated exposure to language, pictures and books. Thankfulness: \"thank you\" plus item names repeat daily in the same context."
+  ],
+  "steam": {
+   "name": "Thank-You Sensory Bin",
+   "desc": "Teachers fill the tub with dried corn or pasta and bury the four items inside. Children dig through the bin with their hands and scooping cups to find each item. When a child pulls one out, the teacher names it, hugs or pats it, and says \"Thank you for the bear!\" before dropping it back in for the next child. Teachers use the same words and motions for every item, every time.",
+   "supplies": [
+    "A shallow plastic tub, dried corn or large dry pasta, scooping cups, a small stuffed animal, a soft blanket square, a plastic cup, and a photo of a classroom friend (laminated)."
+   ],
+   "img": "../media/activities/thankful/ones_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Thankful Sun Catcher",
+    "desc": "",
+    "supplies": [
+     "Clear contact paper, tissue paper squares in fall colors, and a few large leaf shapes cut from construction paper."
+    ],
+    "img": "../media/activities/thankful/ones_craft1.webp"
+   },
+   {
+    "name": "Corn Rolling/Stamping",
+    "desc": "",
+    "supplies": [
+     "White construction paper (Full sheet per child), Corn on the cob (At least 3), Fall colored paint (Orange, yellow, green)"
+    ],
+    "img": "../media/activities/thankful/ones_craft2.webp"
+   },
+   {
+    "name": "Thankful Handprint Turkey",
+    "desc": "",
+    "supplies": [
+     "Brown and orange washable paint, White construction paper (Full sheet per child), paint trays, smocks, and a marker."
+    ],
+    "img": "../media/activities/thankful/ones_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Pumpkin Pie Playdough",
+    "group": "Small group",
+    "desc": "Teachers mix and knead the dough using edible ingredients (1 cup flour, 1/2 cup salt, 2 tbsp cream of tartar, tbsp oil (vegetable or coconut), cup water,1 tbsp pumpkin pie spice, orange food coloring, or 2 tbsp canned pumpkin puree). Children squeeze, pat, pull, and poke it. The spice gives it a pumpkin pie scent that children lean in to smell. Large cookie cutters and rolling pins are provided as well.",
+    "supplies": [],
+    "img": "../media/activities/thankful/ones_act1.webp"
+   },
+   {
+    "name": "Fill and Dump the Thankful Basket",
+    "group": "Large group",
+    "desc": "Teachers set out a basket and large, safe items (soft blocks, fabric squares, big plastic cups). Children drop items in and dump them out, again and again. Teachers say \"Thank you for the block!\" with each one and count out loud as items go in. One-to-one counting and cause-and-effect in one activity.",
+    "supplies": [],
+    "img": "../media/activities/thankful/ones_act2.webp"
+   },
+   {
+    "name": "Soft and Hard Sorting",
+    "group": "Large group",
+    "desc": "Teachers set out a tub with two sections and a pile of soft items (fabric, cotton balls, felt) and hard items (blocks, plastic cups, wooden rings). Children drop each item into a section while teachers say \"Soft — thank you, soft!\"",
+    "supplies": [],
+    "img": "../media/activities/thankful/ones_act3.webp"
+   },
+   {
+    "name": "One for You, One for Me",
+    "group": "Small group",
+    "desc": "Teachers take one item and hand it to a child, saying \"One for you.\" Then teachers take one for themselves and say \"One for me.\" Children hand items back and forth with teachers and with each other. Teachers count items as they're given out and say \"thank you\" each time an item changes hands.",
+    "supplies": [],
+    "img": "../media/activities/thankful/ones_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "thank-twos",
+  "age": "Twos",
+  "ageId": "twos",
+  "theme": "Being Thankful",
+  "short": "Being Thankful",
+  "letter": "Nn",
+  "overview": "",
+  "circle": "During circle time, the children will explore the theme \"Being Thankful\" and the Thanksgiving holiday through fun and interactive activities. We will talk about Thanksgiving as a time when families and friends gather to share a meal and say thank you, and we will look at simple pictures of a turkey, a table, and people eating together. We will pass a soft thank-you heart around the circle, and when the child then hands the heart to a friend, we will practice saying ‘’Thank you’’. The children will participate in the fingerplay \"Open, Shut Them,\" opening and shutting their hands, folding them in their laps, and clapping along as we say thank you to our friends. We will then read The Thankful Book by Todd Parr, and look at pictures of friends, food, pets, and hugs. We will also ask the children what they are thankful for. Book of the week: The Thankful Book by Todd Parr",
+  "letterPlan": "Activity Name: N is for Nest Supplies: A shallow basket or plastic tub, shredded paper or tissue paper strips, a laminated picture of a bird's nest, a laminated uppercase \"N\" and lowercase \"n\" card, and a small stuffed bird or animal. Description: Teachers tape the \"Nn\" card to the front of the tub and set it in the middle of the circle. Children take turns dropping shredded paper into the tub to build a nest, one handful at a time. As each piece goes in, the teacher says \"N is for nest — nnnn!\" and points to the letter card. When the nest is full, teachers tuck the stuffed animal in and everyone says \"Nnnn... nest!\" together.",
+  "objectives": [
+   "Emotional Functioning: Labels simple emotions in self and others, Children say or echo \"happy\" and \"thank you\" when they receive something.",
+   "Sense of Identity and Belonging: Participates in and initiates familiar routines and rituals. Children join in the thank-you song and hand items to friends to say thank you.",
+   "Vocabulary: Uses increased vocabulary to describe objects, actions and events. Children use two-word phrases such as \"thank you\" and \"my turn\""
+  ],
+  "steam": {
+   "name": "Dancing Corn Experiment",
+   "desc": "Teachers pour water and baking soda into the container, then add a small handful of popcorn kernels. Teachers slowly pour in the vinegar and children watch the kernels rise and fall, bobbing up and down in the fizz. Teachers stay close and name what children see as it happens: \"Up! Down! The kernels are dancing!\" Children can point, reach toward the container, or say \"up\" and \"down\" with the teacher. Repeat the reaction two or three times through the week so children learn to expect the fizz.",
+   "supplies": [
+    "Clear container, Water, 2 tablespoons baking soda, Popcorn kernels, Vinegar"
+   ],
+   "img": "../media/activities/thankful/twos_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Fingerpaint Paper Plate Turkey",
+    "desc": "",
+    "supplies": [
+     "Paper plate, Brown construction paper (Cut into shape to resemble turkey head), Red construction paper (Cut into shape to resemble turkey’s wattle), Orange construction paper (Cut into triangle to resemble turkey’s beak), Googly eyes, Fall colored paint (Red, orange, yellow), Liquid glue"
+    ],
+    "img": "../media/activities/thankful/twos_craft1.webp"
+   },
+   {
+    "name": "Feather Painting",
+    "desc": "",
+    "supplies": [
+     "Feathers, Fall colored paint (Red, orange, yellow), Printer paper (Standard 8.5x11), Art tray (To hold materials)"
+    ],
+    "img": "../media/activities/thankful/twos_craft2.webp"
+   },
+   {
+    "name": "Thankful Handprint Wreath",
+    "desc": "",
+    "supplies": [
+     "White paper (To paint handprints on, will later be cut out), Green and brown washable paint, a paper plate with the center cut out, paint trays, and smocks."
+    ],
+    "img": "../media/activities/thankful/twos_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Feed the Turkey",
+    "group": "Small group",
+    "desc": "Children use tweezers to pick up colorful pom-poms and feed the turkey, developing fine motor skills, hand-eye coordination, and color recognition.",
+    "supplies": [],
+    "img": "../media/activities/thankful/twos_act1.webp"
+   },
+   {
+    "name": "Big and Small Turkeys",
+    "group": "Small group",
+    "desc": "Children will sort illustrated turkeys into two groups according to their sizes.",
+    "supplies": [],
+    "img": "../media/activities/thankful/twos_act2.webp"
+   },
+   {
+    "name": "Shape Stamping",
+    "group": "Small group",
+    "desc": "Teachers tape butcher paper to a low table and set out large sponges cut into a circle, square, and triangle with shallow paint trays. Children press the sponges onto the paper however they like. Teachers name each shape as it lands — \"A circle! Thank you, circle!\" — and point to a matching shape card.",
+    "supplies": [],
+    "img": "../media/activities/thankful/twos_act3.webp"
+   },
+   {
+    "name": "Colorful Dinner Plates",
+    "desc": "Children will match colored food cutouts to plates of the same color while practicing naming familiar colors.",
+    "supplies": [],
+    "img": "../media/activities/thankful/twos_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "thank-threes",
+  "age": "Threes",
+  "ageId": "threes",
+  "theme": "Being Thankful",
+  "short": "Being Thankful",
+  "letter": "Nn",
+  "overview": "",
+  "circle": "During circle time, the children will explore the theme \"Being Thankful\". We will talk about Thanksgiving as a time when families and friends gather to share a meal and say thank you, and we will look at simple pictures of a turkey, a table, and people eating together. The children will participate in the fingerplay \"Five Little Turkeys,\" counting down as each turkey runs away and clapping when the last one comes back. Then, we will read the book of the week, ‘’Thanks for Thanksgiving’’ by Julie Markes, and talk about the food, people, and traditions on each page. We will also encourage the children to use words like \"thank you,\" \"you're welcome,\" and \"please\" with their friends, and to share what makes them feel thankful. Book of the week: ‘’Thanks for Thanksgiving’’ by Julie Markes",
+  "letterPlan": "Activity: N is for Thank-You Note Supplies: Paper or blank cards, crayons or washable markers, letter \"N\" stamp or sticker, envelopes, and a basket. Description: Each child chooses someone to thank and draws or scribbles on a card. Teachers write \"Thank you\" and the person's name on it, then help the child add an \"N\" stamp or sticker to the card as the letter of the week. Children put their cards in envelopes and drop them in the basket. Each time a child stamps the \"N,\" teachers point to the letter card and say \"N is for note — nnnn!\"",
+  "objectives": [
+   "Emotional Functioning: Recognizes the emotions of peers and responds with empathy and compassion.",
+   "Sense of Identity and Belonging: Develops sense of identity and belonging through routines, rituals and interactions. Children take an active role in the thank-you routine — leading the song, holding the heart, and telling the group what they are thankful for.",
+   "Vocabulary: Uses expanded vocabulary to describe objects, actions and events, and uses words to express ideas."
+  ],
+  "steam": {
+   "name": "Tilt, Roll & Drop!",
+   "desc": "The children will work together to guide colorful balls into a hole in the center of a cardboard tray. Each child will hold a string and take turns lifting or lowering their side to see which way the balls rolled. They will experiment with small and big tilts, noticing how changing the slope affects the balls speed and direction. This hands-on challenge encourages teamwork, problem-solving, and hand-eye coordination.",
+   "supplies": [
+    "Cardboard tray or shallow box lid with a hole cut in the center, Colorful balls (ping-pong balls, small soft balls, or large pompoms), String or yarn, one length per child, Tape or a hole punch to attach the strings to the tray"
+   ],
+   "img": "../media/activities/thankful/threes_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Feather Letter Turkeys",
+    "desc": "",
+    "supplies": [
+     "White paper plate, Orange, red, and brown construction paper (Cut into feathers, there should be one feather for EACH letter in each childs name), Liquid Glue, Googly eyes, Orange construction paper (Cut into triangles to represent turkey’s beak), Red construction paper (Cut into shape to represent turkey’s wattle)"
+    ],
+    "img": "../media/activities/thankful/threes_craft1.webp"
+   },
+   {
+    "name": "Piece of Pie",
+    "desc": "",
+    "supplies": [
+     "Paper plate cut into shape of triangle (One per child), Orange tissue paper or construction paper (Cut into squares) Liquid glue, Cotton balls (One per child to represent whipped cream)"
+    ],
+    "img": "../media/activities/thankful/threes_craft2.webp"
+   },
+   {
+    "name": "Turkey Headbands",
+    "desc": "",
+    "supplies": [
+     "Brown construction paper (Cut into strips to later be turned into headband that fits around childs head), White construction paper (Cut into big circles, about the size of your palm, with 2 for each child), Orange construction paper (Cut into shape of triangle to represent turkey’s beak), Black construction paper (Cut into smaller circles than the white, about half of the size, 2 for each child), Yellow, red and orange consutrction paper (Cut into leaves, about 3-4 for each child), Liquid Glue"
+    ],
+    "img": "../media/activities/thankful/threes_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "First, Next and Last",
+    "group": "Small group",
+    "desc": "Children will sequence three pictures showing someone receiving a gift, opening it and saying thank you.",
+    "supplies": [],
+    "img": "../media/activities/thankful/threes_act1.webp"
+   },
+   {
+    "name": "Match the Beginning Sound",
+    "group": "Small group",
+    "desc": "Teachers lay the letter cards across the table and hold up one picture at a time. Children say the word together, then listen for the beginning sound and place the picture under the matching letter.",
+    "supplies": [],
+    "img": "../media/activities/thankful/threes_act2.webp"
+   },
+   {
+    "name": "Match My Mittens",
+    "group": "Small group",
+    "desc": "Children will match pairs of mittens according to their colors, patterns, and designs. Children will discuss why they are thankful for clothing that keeps them warm.",
+    "supplies": [],
+    "img": "../media/activities/thankful/threes_act3.webp"
+   },
+   {
+    "name": "Thankful Patterns",
+    "group": "Small group",
+    "desc": "Children will complete simple AB patterns using pictures of hearts, houses, families and food.",
+    "supplies": [],
+    "img": "../media/activities/thankful/threes_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "thank-fours",
+  "age": "Fours",
+  "ageId": "fours",
+  "theme": "Being Thankful",
+  "short": "Being Thankful",
+  "letter": "Nn",
+  "overview": "",
+  "circle": "Children will participate in a group discussion about the meaning of being thankful and identify people, places, and things they appreciate in their everyday lives. The teacher will introduce theme-related vocabulary, including gratitude, kindness, generosity, and appreciation. Children will participate in the fingerplay of the week, “Five Thankful Fingers,” . Then, they will read the book of the week and encourage children to recognize different reasons to be thankful. Children will answer open-ended questions, practice expressing gratitude using complete sentences, and contribute to a classroom thankful tree. Book of the week: Bear Says Thanks by Karma Wilson",
+  "letterPlan": "Letter of the Week: N – N is for Nice Children will practice recognizing uppercase and lowercase N while exploring the meaning of being nice to others. Children will identify pictures of nice actions, such as sharing toys, helping friends, and saying thank you. They will then decorate a large letter N by gluing pictures of these actions inside the letter. Throughout the activity, children will practice producing the /n/ sound and identifying words that begin with N.",
+  "objectives": [
+   "Social and Emotional Development: Children will express gratitude and demonstrate kindness toward others.",
+   "Language and Literacy: Children will use words and complete sentences to describe what they are thankful for.",
+   "Mathematics: Children will count, sort, and compare quantities of objects related to the theme of gratitude."
+  ],
+  "steam": {
+   "name": "The Thankful Friendship Bridge",
+   "desc": "Children will work collaboratively to design and construct a bridge connecting two toy friends. They will experiment with different materials, test the strength of their bridges by placing toy figures on them, and make predictions about how much weight their structures can support. Children will practice sharing materials, taking turns, helping one another, and expressing gratitude toward their classmates. This activity will strengthen engineering skills, problem-solving, critical thinking, cooperation, and mathematical reasoning while emphasizing the importance of friendship and being thankful for others.",
+   "supplies": [
+    "Craft sticks, Paper cups, Cardboard, Building blocks, Small toy figures, Masking tape"
+   ],
+   "img": "../media/activities/thankful/fours_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "‘’I am Thankful’’ Turkey Hats",
+    "desc": "",
+    "supplies": [
+     "Brown construction paper (Cut into strips to later be turned into headband that fits around childs head), White construction paper (Cut into big circles, about the size of your palm, with 2 for each child), Orange construction paper (Cut into shape of triangle to represent turkey’s beak), Black construction paper (Cut into smaller circles than the white, about half of the size, 2 for each child), Yellow, red and orange consutrction paper (Cut into leaves, about 3-4 for each child), Liquid Glue, Marker"
+    ],
+    "img": "../media/activities/thankful/fours_craft1.webp"
+   },
+   {
+    "name": "A Plate Full of Gratitude",
+    "desc": "",
+    "supplies": [
+     "1 white, 9-inch paper plate, 6–10 printed pictures of things children may be thankful for, Assorted magazine cutouts, Colored construction paper, Washable markers and crayons, Glue stick, Child-safe scissors, Printed label reading “A Plate Full of Gratitude” (Everything is per child)"
+    ],
+    "img": "../media/activities/thankful/fours_craft2.webp"
+   },
+   {
+    "name": "Thankful Handprint Wreath",
+    "desc": "",
+    "supplies": [
+     "1 large paper plate with the center removed, Red, orange, yellow, and brown construction paper, 6–8 traced handprint cutouts, Pencil for tracing hands, Child-safe scissors, Glue stick, Washable markers, 8-inch piece of ribbon for hanging, Printed label reading “I Am Thankful” (Everything is per child)"
+    ],
+    "img": "../media/activities/thankful/fours_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "What Are We Thankful For? – Graphing",
+    "group": "Large group",
+    "desc": "Children will select something they are thankful for and place their response on a classroom picture graph. Together, children will count and compare the results to determine which category has the most, least or equal number of responses.",
+    "supplies": [],
+    "img": "../media/activities/thankful/fours_act1.webp"
+   },
+   {
+    "name": "Solid and Flat Shapes",
+    "group": "Small group",
+    "desc": "Children will identify and differentiate between two-dimensional and three- dimensional shapes by examining familiar objects, such as a ball, book, gift box and plate.",
+    "supplies": [],
+    "img": "../media/activities/thankful/fours_act2.webp"
+   },
+   {
+    "name": "Thankful Syllable Sorting",
+    "group": "Small group",
+    "desc": "Children will clap the syllables in theme-related words such as home, family, friendship, teacher, kindness and gratitude. They will sort the corresponding pictures to a picture card with the same number.",
+    "supplies": [],
+    "img": "../media/activities/thankful/fours_act3.webp"
+   },
+   {
+    "name": "Thankful Compound Words",
+    "group": "Large group",
+    "desc": "Children will combine two familiar picture words to form a compound word, such as cup and cake, rain and bow, sun and flower, or play and ground. Children will also practice separating compound words into their individual parts.",
+    "supplies": [],
+    "img": "../media/activities/thankful/fours_act4.webp"
+   }
+  ]
+ }
+];
+
+/* Seasonal Changes - Winter (week 15): from Amy's 12/3/2026 PDFs, wording copied as written */
+window.WINTER=[
+ {
+  "id": "winter-ones",
+  "age": "Ones",
+  "ageId": "ones",
+  "theme": "Seasonal Changes - Winter",
+  "short": "Seasonal Changes - Winter",
+  "letter": "Pp",
+  "overview": "",
+  "circle": "Children will explore the characteristics of winter through age-appropriate pictures, sensory experiences, and interactive movements. The teacher will introduce winter-related vocabulary, including cold, snow, ice, mittens, hat, and coat, while encouraging children to point to pictures and imitate familiar words. Children will participate in the fingerplay of the week, “Little Snowflakes,” using their fingers to imitate falling snow and their arms to demonstrate cold and windy weather. The book of the week, That's Not My Snowman... by Fiona Watt, will encourage sensory exploration, picture recognition, and early language development through its interactive textures and repetitive language. Children will explore winter clothing, feel soft and fuzzy fabrics, and imitate putting on hats and mittens. The teacher will introduce winter animals, such as penguins and polar bears, and encourage children to imitate their movements. Book of the week: That's Not My Snowman... by Fiona Watt",
+  "letterPlan": "Letter of the Week: P – P is for Penguin Children will explore a large uppercase letter P by finger painting it with black and white paint. The teacher will introduce the letter P and its sound while showing pictures of penguins and encouraging children to imitate penguin movements.",
+  "objectives": [
+   "Scientific Inquiry: Children will explore winter-related objects, textures, and temperature differences through sensory experiences. Language and Literacy: Children will develop receptive and expressive language through exposure to familiar winter vocabulary. Mathematical Thinking: Children will explore matching, sorting, and size differences using winter-themed objects."
+  ],
+  "steam": {
+   "name": "Ice Painting",
+   "desc": "Children will explore the characteristics of ice by painting with frozen, colored water. The teacher will model how to move the ice across the paper, encouraging children to observe the colorful marks created as the ice melts. Children will explore temperature, texture, and color while discovering how ice changes from a solid to a liquid as it warms. The teacher will introduce winter-related vocabulary, including cold, ice, frozen, wet, and melting.",
+   "supplies": [
+    "Water, Nontoxic washable finger paint, large ice cube molds, Jumbo craft sticks for handles, Thick white cardstock, Shallow sensory trays, Art smocks"
+   ],
+   "img": "../media/activities/winter/ones_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "My Melted Snowman",
+    "desc": "",
+    "supplies": [
+     "One sheet of blue cardstock, white nontoxic washable finger paint, large precut black paper circles, a large orange paper triangle, two brown paper arms, washable school glue, an art smock (Materials are per child)"
+    ],
+    "img": "../media/activities/winter/ones_craft1.webp"
+   },
+   {
+    "name": "Finger-Painted Winter Tree",
+    "desc": "",
+    "supplies": [
+     "A printed bare tree outline on blue cardstock, white washable finger paint, a shallow paint tray, an art smock (Materials are per child)"
+    ],
+    "img": "../media/activities/winter/ones_craft2.webp"
+   },
+   {
+    "name": "Sponge-Painted Polar Bear",
+    "desc": "",
+    "supplies": [
+     "One large polar bear outline printed on blue cardstock, white washable paint, a large soft sponge, a shallow paint tray, an art smock"
+    ],
+    "img": "../media/activities/winter/ones_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Feed the Penguins",
+    "group": "Small group",
+    "desc": "Children will place large fish cutouts beside illustrated penguins while the teacher models counting from one to three, introducing one-to-one correspondence.",
+    "supplies": [],
+    "img": "../media/activities/winter/ones_act1.webp"
+   },
+   {
+    "name": "Colorful Winter Hats",
+    "group": "Small group",
+    "desc": "Children will match winter hat cutouts to corresponding colored backgrounds, developing beginning color recognition and matching skills.",
+    "supplies": [],
+    "img": "../media/activities/winter/ones_act2.webp"
+   },
+   {
+    "name": "Rescue the Winter Animals",
+    "group": "Large group",
+    "desc": "Children will uncover large toy winter animals hidden underneath pieces of fabric. As each animal is discovered, the teacher will introduce its name and encourage children to imitate its movements.",
+    "supplies": [],
+    "img": "../media/activities/winter/ones_act3.webp"
+   },
+   {
+    "name": "Wash the Polar Bear",
+    "group": "Small group",
+    "desc": "Children will pretend to wash a toy polar bear while following simple directions, such as wash its feet, wash its nose, and wash its tummy. This activity will strengthen body-part recognition and receptive language.",
+    "supplies": [],
+    "img": "../media/activities/winter/ones_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "winter-twos",
+  "age": "Twos",
+  "ageId": "twos",
+  "theme": "Seasonal Changes - Winter",
+  "short": "Seasonal Changes - Winter",
+  "letter": "Pp",
+  "overview": "",
+  "circle": "Children will participate in a group discussion about winter and explore how the weather, clothing, and environment may change during this season. The teacher will introduce winter-related vocabulary, including snowflake, frozen, chilly, scarf, boots, and snowman, while encouraging children to identify pictures and communicate using simple words and phrases. Children will participate in the fingerplay of the week, “Five Little Snowmen,” using their fingers to represent snowmen and practicing early counting as each snowman melts. Then they will read the book of the week and introduce children to winter experiences through colorful illustrations and familiar outdoor activities. The teacher will encourage children to identify differences between warm and cold weather and discuss appropriate clothing for each. Book of the week: The Snowy Day by Ezra Jack Keats",
+  "letterPlan": "Letter of the Week: P – P is for Polar Bear Children will decorate a large letter P by sponge painting it with white paint. The teacher will introduce the letter P and its sound while showing pictures of polar bears.",
+  "objectives": [
+   "Scientific Inquiry: Children will explore seasonal changes through hands-on experiences with ice, water, temperature, and winter weather.",
+   "Language and Literacy: Children will identify familiar winter-related objects and use simple words and phrases to describe them.",
+   "Mathematical Thinking: Children will practice early counting, matching, and sorting winter-themed objects by color, shape, and size."
+  ],
+  "steam": {
+   "name": "Building a Snow Shelter",
+   "desc": "Children will explore how animals find shelter during cold winter weather by constructing miniature snow shelters using different building blocks. The teacher will encourage children to stack, arrange, and balance the blocks to create a shelter large enough for their toy animals. Children will experiment with different building arrangements and rebuild their structures if they fall. The teacher will introduce vocabulary such as inside, outside, cold, warm, tall, and short while encouraging children to count the blocks they use.",
+   "supplies": [
+    "Large white foam building blocks, large toy polar bears and Arctic foxes, and pictures of snowy animal shelters."
+   ],
+   "img": "../media/activities/winter/twos_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Cotton Ball Snowman",
+    "desc": "",
+    "supplies": [
+     "One large snowman template printed on blue cardstock, large cotton balls for supervised use, large precut black construction paper eyes and buttons, an orange paper carrot nose, two brown paper arms, a black paper hat, and nontoxic washable school glue. (Materials are per child)"
+    ],
+    "img": "../media/activities/winter/twos_craft1.webp"
+   },
+   {
+    "name": "Handprint Winter Tree",
+    "desc": "",
+    "supplies": [
+     "One sheet of blue cardstock, brown and white washable paint, a soft paintbrush, a large sponge, a shallow paint tray, an art smock (Materials are per child)"
+    ],
+    "img": "../media/activities/winter/twos_craft2.webp"
+   },
+   {
+    "name": "Decorate My Winter Hat",
+    "desc": "",
+    "supplies": [
+     "One large winter hat template printed on cardstock, assorted washable crayons, large colorful tissue paper pieces, large felt and fleece pieces, a precut paper pom-pom for the top of the hat, and washable school glue. (Materials are per child)"
+    ],
+    "img": "../media/activities/winter/twos_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Dress the Snowman",
+    "group": "Small group",
+    "desc": "Children will dress a large snowman cutout by following simple verbal directions, such as “Put on the hat” or “Find the scarf.” Children will practice identifying winter clothing and following one-step directions.",
+    "supplies": [],
+    "img": "../media/activities/winter/twos_act1.webp"
+   },
+   {
+    "name": "Snowman Button Counting",
+    "group": "Small group",
+    "desc": "Children will place one to five large button cutouts onto illustrated snowmen. The teacher will model counting each button as it is placed.",
+    "supplies": [],
+    "img": "../media/activities/winter/twos_act2.webp"
+   },
+   {
+    "name": "Snowman Puzzle Matching",
+    "group": "Small group",
+    "desc": "Children will assemble simple two- or three-piece snowman puzzles, matching corresponding shapes and body parts.",
+    "supplies": [],
+    "img": "../media/activities/winter/twos_act3.webp"
+   },
+   {
+    "name": "Frozen Color Mixing",
+    "desc": "Children will move large blocks of differently colored ice around a shallow tray with teacher assistance. They will observe the colors combining as the ice melts.",
+    "supplies": [],
+    "img": "../media/activities/winter/twos_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "winter-threes",
+  "age": "Threes",
+  "ageId": "threes",
+  "theme": "Seasonal Changes - Winter",
+  "short": "Seasonal Changes - Winter",
+  "letter": "Pp",
+  "overview": "",
+  "circle": "Children will participate in a group discussion about how the environment changes during winter, including colder temperatures, shorter days, and changes in plants and animal behavior. The teacher will introduce winter vocabulary such as hibernation, frost, icicle, evergreen, and freezing. Children will participate in an interactive activity called “Getting Ready for Winter,” where they will sort pictures of clothing, animals, and outdoor activities according to whether they are associated with warm or cold weather. Children will engage in the fingerplay “Five Little Penguins,” incorporating counting, hand movements, and waddling motions to strengthen language development and coordination. They will then read the book of the week. After reading, children will identify the animals from the story, recall simple events, and answer open-ended questions about how animals stay warm during winter. Book of the week: The Mitten by Jan Brett",
+  "letterPlan": "Children will participate in a fun, movement-based activity called “Pop, Pop, P!” The teacher will introduce the letter P and its sound (/p/), encouraging children to repeat it together. Children will pretend to be pieces of popcorn by crouching down low and jumping up when the teacher says, “POP!” While playing, the teacher will introduce other words that begin with P, such as penguin, puppy, pig, and pizza. Children will use their bodies to act out each word through simple movements and pretend play.",
+  "objectives": [
+   "Scientific Inquiry: Children will observe, investigate, and describe seasonal changes associated with winter, including changes in temperature, weather, plants, and animal behavior. Language and Literacy: Children will develop winter-related vocabulary, participate in discussions, answer simple questions, and describe winter experiences using words and short sentences. Mathematical Thinking: Children will demonstrate early mathematical skills by counting, comparing quantities, identifying shapes, sorting objects by attributes, and creating simple patterns using winter-themed materials."
+  ],
+  "steam": {
+   "name": "Winter Ice Exploration",
+   "desc": "Children will explore ice through a fun, hands-on winter STEAM experience! Place ice cubes and small plastic winter animals inside a tray. Encourage children to touch, observe, and describe how the ice feels (cold, hard, slippery).Invite children to use droppers or small cups to pour room temperature, colored water over the ice and watch what happens. Add a little salt and observe how it changes the ice. Encourage children to use spoons to help free the frozen animals.",
+   "supplies": [
+    "Ice cubes, Small plastic containers or trays, Room remperature water, Droppers or small cups, Blue food coloring, Plastic winter-themed animals, Salt, Small spoons"
+   ],
+   "img": "../media/activities/winter/threes_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "My Melted Snowman",
+    "desc": "",
+    "supplies": [
+     "Blue paper (8.5x11), Cut out saying “My snowman was melted because…” (1 for each child, to be filled out by teacher with children), Black construction paper top hats (1 for each child), Orange construction paper carrot nose (1 for each child), Red construction paper scarf (1 for each child), White paint, Paint brushes, Silver glitter"
+    ],
+    "img": "../media/activities/winter/threes_craft1.webp"
+   },
+   {
+    "name": "P is for Penguin",
+    "desc": "",
+    "supplies": [
+     "Blue paper (8.5x11) labeled ‘’P is for Penguin’’, Black construction paper letter P (about half the size of the blue paper), Orange construction paper (Cut into trianlges to resemble beak, and cut into the shape of the penguins feet (2 per child), White construction paper Semi-circle (About the size of the black letter P), Googley eyes, Liquid glue"
+    ],
+    "img": "../media/activities/winter/threes_craft2.webp"
+   },
+   {
+    "name": "Frosty the Snowman",
+    "desc": "",
+    "supplies": [
+     "Construction paper (blue or purple), Cotton balls, Accessories precut from construction paper (hat, scarf, nose, and buttons), Googley eyes, Liquid glue"
+    ],
+    "img": "../media/activities/winter/threes_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Winter Picture Sequencing",
+    "group": "Small group",
+    "desc": "Children will arrange three illustrated cards in the correct order to demonstrate winter-related activities, such as building a snowman or getting dressed for cold weather. Children will practice using the words first, next, and last.",
+    "supplies": [],
+    "img": "../media/activities/winter/threes_act1.webp"
+   },
+   {
+    "name": "Snowflake Letter Matching",
+    "group": "Small group",
+    "desc": "Children will match uppercase letters printed on snowflakes to corresponding letters on a winter-themed letter board.",
+    "supplies": [],
+    "img": "../media/activities/winter/threes_act2.webp"
+   },
+   {
+    "name": "Shortest to Tallest Snowmen",
+    "group": "Small group",
+    "desc": "Children will arrange snowman cutouts from shortest to tallest, developing early measurement and comparison skills.",
+    "supplies": [],
+    "img": "../media/activities/winter/threes_act3.webp"
+   },
+   {
+    "name": "Winter Prepositions of Place",
+    "group": "Small group",
+    "desc": "Children will move a snowman or penguin cutout according to verbal directions, practicing prepositions such as above, below, beside, behind, inside, and in front of.",
+    "supplies": [],
+    "img": "../media/activities/winter/threes_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "winter-fours",
+  "age": "Fours",
+  "ageId": "fours",
+  "theme": "Seasonal Changes - Winter",
+  "short": "Seasonal Changes - Winter",
+  "letter": "Pp",
+  "overview": "",
+  "circle": "Children will participate in a group discussion about the characteristics of winter and how seasonal changes affect people, plants, animals, and the environment. The teacher will introduce winter-related vocabulary such as migration, hibernation, insulation, frost, and temperature. Children will participate in an interactive activity called “How Do Animals Survive Winter?” where they will sort animal pictures into three categories: animals that hibernate, animals that migrate, and animals that remain active during winter. The teacher will encourage children to make predictions, explain their choices, and compare how different animals adapt to colder temperatures. Children will participate in the fingerplay “Five Little Snowflakes,” incorporating hand movements, backward counting, and simple subtraction as each snowflake disappears. The book of the week will be read, and children will participate in an open-ended discussion about what happens beneath the snow, how animals survive during winter, and how winter in Florida differs from winter in colder regions. Book of the week: Over and Under the Snow by Kate Messner.",
+  "letterPlan": "Children will participate in a fun, movement-based activity called “Pop, Pop, P!” The teacher will introduce the letter P and its sound (/p/), encouraging children to repeat it together. Children will pretend to be pieces of popcorn by crouching down low and jumping up when the teacher says, “POP!” While playing, the teacher will introduce other words that begin with P, such as penguin, puppy, pig, and pizza. Children will use their bodies to act out each word through simple movements and pretend play.",
+  "objectives": [
+   "Scientific Inquiry – Children explore and observe their environment using their senses to identify changes inweatherand temperature.",
+   "Language and Literacy – Children develop listening and communication skills by discussing winter weather, clothing, and seasonal changes.",
+   "Social Studies – Children begin to recognize changes in their daily environment and understand that seasons bring changes in weather and activities."
+  ],
+  "steam": {
+   "name": "Designing a Winter Animal Shelter",
+   "desc": "Children will become engineers by designing and constructing shelters to protect winter animals from cold winds. Children will explore different materials, make predictions about which materials will provide the best protection, and work collaboratively to build their shelters. The teacher will use a handheld fan to simulate winter winds and test the stability of each structure. Children will observe the results, discuss which designs were most successful, and make improvements to their shelters.",
+   "supplies": [
+    "Large building blocks, cardboard pieces, craft sticks, cotton fabric, felt, aluminum foil, large toy winter animals, white construction paper, masking tape, and a handheld fan operated by the teacher."
+   ],
+   "img": "../media/activities/winter/fours_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "My Melted Snowman",
+    "desc": "",
+    "supplies": [
+     "Blue paper (8.5x11), Cut out saying “My snowman was melted because…” (1 for each child, to be filled out by teacher with children), Black construction paper top hats (1 for each child), Orange construction paper carrot nose (1 for each child), Red construction paper scarf (1 for each child), White paint, Paint brushes, Silver glitter"
+    ],
+    "img": "../media/activities/winter/fours_craft1.webp"
+   },
+   {
+    "name": "Q-tip Painted Winter Tree",
+    "desc": "",
+    "supplies": [
+     "Dark blue paper (8.5x11) labeled “Q-tip Painted Tree”, Brown construction paper tree trunk cutout (1 for each child, roughly the size of the dark blue paper), Q-tips, White paint"
+    ],
+    "img": "../media/activities/winter/fours_craft2.webp"
+   },
+   {
+    "name": "Snowman Numbers 1-5",
+    "desc": "",
+    "supplies": [
+     "Snowman body printable (Precut for students), Includes the following for each student: Snowman head with face, Top hat, five snowballs labeled 1-5; Various colors of crayons, Glue sticks"
+    ],
+    "img": "../media/activities/winter/fours_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Winter Words Beginning Sound",
+    "group": "Large group",
+    "desc": "During large group, students will look at various words without their first letter next to different pictures. Based off pictures next to the word, students will guess what the word is. Then, they will make the beginning sound of that word, and identify the letter that should be at the beginning of the word.",
+    "supplies": [],
+    "img": "../media/activities/winter/fours_act1.webp"
+   },
+   {
+    "name": "Feed The Penguin",
+    "group": "Small group",
+    "desc": "During small group, students will use jumbo tweezers to feed the “fish” to the penguin. Each penguin around the table will have a different number. Students must match that number to the number of fish they feed the penguin.",
+    "supplies": [],
+    "img": "../media/activities/winter/fours_act2.webp"
+   },
+   {
+    "name": "Sort The Penguins: Shortest to Tallest",
+    "group": "Small group",
+    "desc": "During small group, students will sort penguins into correct order based on shortest to tallest. Students will work together in groups of 2-3 to arrange the penguins in the correct order, and be able to identify the shortest, the tallest, and the penguin that is in the middle,",
+    "supplies": [],
+    "img": "../media/activities/winter/fours_act3.webp"
+   },
+   {
+    "name": "Snowball Alphabet Sorting",
+    "group": "Small group",
+    "desc": "During small group, there will be alphabet cards that are labeled with letters A-P In the middle of the table. Scattered around, will be “snowball” cut outs of those same letters, either uppercase or lowercase, with one letter in each snowball. Students will match snowball to the snowy field picture based off the letter that is listed.",
+    "supplies": [],
+    "img": "../media/activities/winter/fours_act4.webp"
+   }
+  ]
+ }
+];

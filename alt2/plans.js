@@ -3229,6 +3229,13 @@ window.THANKFUL=[
   ],
   "steam": {
    "name": "Thank-You Sensory Bin",
+   "dev": {
+    "physical": "Digging and scooping build hand strength.",
+    "cognitive": "Finds hidden items and learns they are still there.",
+    "language": "Hears \"thank you\" and each item's name.",
+    "emotional": "Feels joy in saying thanks."
+   },
+   "why": "Digging for hidden treasures while hearing \"thank you\" makes gratitude a happy, repeated routine.",
    "desc": "Teachers fill the tub with dried corn or pasta and bury the four items inside. Children dig through the bin with their hands and scooping cups to find each item. When a child pulls one out, the teacher names it, hugs or pats it, and says \"Thank you for the bear!\" before dropping it back in for the next child. Teachers use the same words and motions for every item, every time.",
    "supplies": [
     "A shallow plastic tub, dried corn or large dry pasta, scooping cups, a small stuffed animal, a soft blanket square, a plastic cup, and a photo of a classroom friend (laminated)."
@@ -3238,7 +3245,12 @@ window.THANKFUL=[
   "crafts": [
    {
     "name": "Thankful Sun Catcher",
-    "desc": "",
+    "dev": {
+     "physical": "Pressing and sticking build hand control.",
+     "cognitive": "Sees light shine through colors."
+    },
+    "why": "Sticking bright tissue to a sun catcher builds hand control and celebrates fall colors.",
+    "desc": "Children press tissue paper squares in fall colors and a few large paper leaf shapes onto a sheet of sticky clear contact paper to make a colorful sun catcher. The teacher holds the contact paper steady, then hangs it in a window so the light shines through.",
     "supplies": [
      "Clear contact paper, tissue paper squares in fall colors, and a few large leaf shapes cut from construction paper."
     ],
@@ -3246,7 +3258,12 @@ window.THANKFUL=[
    },
    {
     "name": "Corn Rolling/Stamping",
-    "desc": "",
+    "dev": {
+     "physical": "Rolling and pressing build hand control.",
+     "cognitive": "Sees bumpy kernel patterns on paper."
+    },
+    "why": "Rolling a corn cob in paint makes bumpy prints and explores a fall harvest food.",
+    "desc": "Children roll or stamp corn on the cob in orange, yellow, and green paint across a full sheet of white paper to make bumpy, kernel-patterned prints. The teacher names the colors and talks about corn as something to be thankful for.",
     "supplies": [
      "White construction paper (Full sheet per child), Corn on the cob (At least 3), Fall colored paint (Orange, yellow, green)"
     ],
@@ -3254,7 +3271,12 @@ window.THANKFUL=[
    },
    {
     "name": "Thankful Handprint Turkey",
-    "desc": "",
+    "dev": {
+     "physical": "Pressing a hand onto paper builds body awareness.",
+     "cognitive": "Sees their own hand become a turkey."
+    },
+    "why": "Turning their own handprint into a turkey makes a keepsake and helps children notice their hands.",
+    "desc": "The teacher paints each child's hand with brown and orange washable paint and helps them press it onto a full sheet of white paper to make a turkey. When it dries, the teacher draws on the face with a marker. Smocks keep clothes clean.",
     "supplies": [
      "Brown and orange washable paint, White construction paper (Full sheet per child), paint trays, smocks, and a marker."
     ],
@@ -3265,29 +3287,74 @@ window.THANKFUL=[
    {
     "name": "Pumpkin Pie Playdough",
     "group": "Small group",
+    "dev": {
+     "physical": "Squeezing and poking build hand strength.",
+     "cognitive": "Notices how dough changes shape.",
+     "language": "Hears squeeze, pat, and poke."
+    },
+    "why": "Squeezing playdough with a cozy fall scent builds hand strength and invites children to explore with their senses.",
     "desc": "Teachers mix and knead the dough using edible ingredients (1 cup flour, 1/2 cup salt, 2 tbsp cream of tartar, tbsp oil (vegetable or coconut), cup water,1 tbsp pumpkin pie spice, orange food coloring, or 2 tbsp canned pumpkin puree). Children squeeze, pat, pull, and poke it. The spice gives it a pumpkin pie scent that children lean in to smell. Large cookie cutters and rolling pins are provided as well.",
-    "supplies": [],
+    "supplies": [
+     "Flour (1 cup)",
+     "Salt (1/2 cup)",
+     "Cream of tartar (2 tbsp)",
+     "Oil (vegetable or coconut)",
+     "Water",
+     "Pumpkin pie spice (1 tbsp)",
+     "Orange food coloring, or canned pumpkin puree (2 tbsp)",
+     "Large cookie cutters",
+     "Rolling pins"
+    ],
     "img": "../media/activities/thankful/ones_act1.webp"
    },
    {
     "name": "Fill and Dump the Thankful Basket",
     "group": "Large group",
+    "dev": {
+     "physical": "Dropping and dumping build hand control.",
+     "cognitive": "Learns in and out, and cause and effect.",
+     "language": "Hears \"thank you\" and counting."
+    },
+    "why": "Filling and dumping is a toddler favorite that teaches in and out while practicing \"thank you.\"",
     "desc": "Teachers set out a basket and large, safe items (soft blocks, fabric squares, big plastic cups). Children drop items in and dump them out, again and again. Teachers say \"Thank you for the block!\" with each one and count out loud as items go in. One-to-one counting and cause-and-effect in one activity.",
-    "supplies": [],
+    "supplies": [
+     "Basket",
+     "Soft blocks",
+     "Fabric squares",
+     "Big plastic cups"
+    ],
     "img": "../media/activities/thankful/ones_act2.webp"
    },
    {
     "name": "Soft and Hard Sorting",
     "group": "Large group",
+    "dev": {
+     "physical": "Grasping and dropping build hand control.",
+     "cognitive": "Feels and sorts soft and hard.",
+     "language": "Hears soft and hard."
+    },
+    "why": "Sorting by touch gives children words for how things feel.",
     "desc": "Teachers set out a tub with two sections and a pile of soft items (fabric, cotton balls, felt) and hard items (blocks, plastic cups, wooden rings). Children drop each item into a section while teachers say \"Soft — thank you, soft!\"",
-    "supplies": [],
+    "supplies": [
+     "Tub with two sections",
+     "Soft items: fabric, cotton balls, felt",
+     "Hard items: blocks, plastic cups, wooden rings"
+    ],
     "img": "../media/activities/thankful/ones_act3.webp"
    },
    {
     "name": "One for You, One for Me",
     "group": "Small group",
+    "dev": {
+     "social": "Takes turns handing items back and forth.",
+     "cognitive": "Learns one-to-one and counting.",
+     "language": "Hears \"one for you, one for me\" and \"thank you.\""
+    },
+    "why": "Handing items back and forth builds turn taking and makes \"thank you\" a natural part of sharing.",
     "desc": "Teachers take one item and hand it to a child, saying \"One for you.\" Then teachers take one for themselves and say \"One for me.\" Children hand items back and forth with teachers and with each other. Teachers count items as they're given out and say \"thank you\" each time an item changes hands.",
-    "supplies": [],
+    "supplies": [
+     "Basket of large, safe items to hand out"
+    ],
     "img": "../media/activities/thankful/ones_act4.webp"
    }
   ]
@@ -3309,6 +3376,12 @@ window.THANKFUL=[
   ],
   "steam": {
    "name": "Dancing Corn Experiment",
+   "dev": {
+    "physical": "Pointing and reaching build hand control.",
+    "cognitive": "Watches kernels rise and fall in the fizz.",
+    "language": "Says \"up\" and \"down.\""
+   },
+   "why": "Watching kernels dance in the fizz is a real science surprise that builds cause and effect.",
    "desc": "Teachers pour water and baking soda into the container, then add a small handful of popcorn kernels. Teachers slowly pour in the vinegar and children watch the kernels rise and fall, bobbing up and down in the fizz. Teachers stay close and name what children see as it happens: \"Up! Down! The kernels are dancing!\" Children can point, reach toward the container, or say \"up\" and \"down\" with the teacher. Repeat the reaction two or three times through the week so children learn to expect the fizz.",
    "supplies": [
     "Clear container, Water, 2 tablespoons baking soda, Popcorn kernels, Vinegar"
@@ -3318,7 +3391,12 @@ window.THANKFUL=[
   "crafts": [
    {
     "name": "Fingerpaint Paper Plate Turkey",
-    "desc": "",
+    "dev": {
+     "physical": "Fingerpainting and gluing build hand control.",
+     "cognitive": "Puts shapes together to build a turkey."
+    },
+    "why": "Fingerpainting a plate turkey is a messy, colorful way to learn the parts of a turkey.",
+    "desc": "Children fingerpaint a paper plate with red, orange, and yellow paint to make the turkey's colorful feathers. When it is dry, they glue on a brown paper head, a red paper wattle, an orange paper beak, and googly eyes, with teacher help as needed.",
     "supplies": [
      "Paper plate, Brown construction paper (Cut into shape to resemble turkey head), Red construction paper (Cut into shape to resemble turkey’s wattle), Orange construction paper (Cut into triangle to resemble turkey’s beak), Googly eyes, Fall colored paint (Red, orange, yellow), Liquid glue"
     ],
@@ -3326,7 +3404,12 @@ window.THANKFUL=[
    },
    {
     "name": "Feather Painting",
-    "desc": "",
+    "dev": {
+     "physical": "Gripping a feather builds hand control.",
+     "cognitive": "Explores the soft marks a feather makes."
+    },
+    "why": "Painting with feathers is a new way to make marks and explore fall colors.",
+    "desc": "Children dip feathers into red, orange, and yellow paint and brush them across a sheet of printer paper, using the feather like a paintbrush. An art tray holds the paint and materials.",
     "supplies": [
      "Feathers, Fall colored paint (Red, orange, yellow), Printer paper (Standard 8.5x11), Art tray (To hold materials)"
     ],
@@ -3334,7 +3417,12 @@ window.THANKFUL=[
    },
    {
     "name": "Thankful Handprint Wreath",
-    "desc": "",
+    "dev": {
+     "physical": "Pressing hands into paint builds body awareness.",
+     "cognitive": "Sees handprints make a circle."
+    },
+    "why": "A wreath of handprints shows each child's place in the group and makes a keepsake.",
+    "desc": "Children press their hands into green and brown washable paint to make handprints on white paper. The teacher cuts out the handprints and glues them around a paper plate with the center cut out to make a wreath. Smocks keep clothes clean.",
     "supplies": [
      "White paper (To paint handprints on, will later be cut out), Green and brown washable paint, a paper plate with the center cut out, paint trays, and smocks."
     ],
@@ -3345,28 +3433,64 @@ window.THANKFUL=[
    {
     "name": "Feed the Turkey",
     "group": "Small group",
+    "dev": {
+     "physical": "Squeezing tweezers builds finger strength.",
+     "cognitive": "Matches and names colors."
+    },
+    "why": "Picking up pom-poms with tweezers builds the finger strength needed for writing.",
     "desc": "Children use tweezers to pick up colorful pom-poms and feed the turkey, developing fine motor skills, hand-eye coordination, and color recognition.",
-    "supplies": [],
+    "supplies": [
+     "Turkey picture or cutout",
+     "Colorful pom-poms",
+     "Tweezers"
+    ],
     "img": "../media/activities/thankful/twos_act1.webp"
    },
    {
     "name": "Big and Small Turkeys",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Compares and sorts by size.",
+     "language": "Uses \"big\" and \"small.\""
+    },
+    "why": "Sorting turkeys by size builds comparing skills and size words.",
     "desc": "Children will sort illustrated turkeys into two groups according to their sizes.",
-    "supplies": [],
+    "supplies": [
+     "Illustrated turkeys in big and small sizes",
+     "Two sorting mats or trays"
+    ],
     "img": "../media/activities/thankful/twos_act2.webp"
    },
    {
     "name": "Shape Stamping",
     "group": "Small group",
+    "dev": {
+     "physical": "Pressing sponges builds hand control.",
+     "cognitive": "Matches stamps to shape cards.",
+     "language": "Hears circle, square, and triangle."
+    },
+    "why": "Stamping shapes lets children feel, see, and name basic shapes.",
     "desc": "Teachers tape butcher paper to a low table and set out large sponges cut into a circle, square, and triangle with shallow paint trays. Children press the sponges onto the paper however they like. Teachers name each shape as it lands — \"A circle! Thank you, circle!\" — and point to a matching shape card.",
-    "supplies": [],
+    "supplies": [
+     "Butcher paper taped to a low table",
+     "Large sponges cut into a circle, square, and triangle",
+     "Shallow paint trays and paint",
+     "Matching shape cards"
+    ],
     "img": "../media/activities/thankful/twos_act3.webp"
    },
    {
     "name": "Colorful Dinner Plates",
+    "dev": {
+     "cognitive": "Matches colors.",
+     "language": "Names familiar colors."
+    },
+    "why": "Matching food cutouts to same-colored plates builds color matching and color words.",
     "desc": "Children will match colored food cutouts to plates of the same color while practicing naming familiar colors.",
-    "supplies": [],
+    "supplies": [
+     "Plates in different colors",
+     "Colored food cutouts to match each plate"
+    ],
     "img": "../media/activities/thankful/twos_act4.webp"
    }
   ]
@@ -3388,6 +3512,13 @@ window.THANKFUL=[
   ],
   "steam": {
    "name": "Tilt, Roll & Drop!",
+   "dev": {
+    "physical": "Lifting and lowering strings builds arm control.",
+    "cognitive": "Predicts how a tilt changes the path of a ball.",
+    "language": "Uses words like tilt, roll, and drop.",
+    "social": "Works with friends as a team."
+   },
+   "why": "Tilting the tray together is a hands-on way to explore slope and teamwork.",
    "desc": "The children will work together to guide colorful balls into a hole in the center of a cardboard tray. Each child will hold a string and take turns lifting or lowering their side to see which way the balls rolled. They will experiment with small and big tilts, noticing how changing the slope affects the balls speed and direction. This hands-on challenge encourages teamwork, problem-solving, and hand-eye coordination.",
    "supplies": [
     "Cardboard tray or shallow box lid with a hole cut in the center, Colorful balls (ping-pong balls, small soft balls, or large pompoms), String or yarn, one length per child, Tape or a hole punch to attach the strings to the tray"
@@ -3397,7 +3528,13 @@ window.THANKFUL=[
   "crafts": [
    {
     "name": "Feather Letter Turkeys",
-    "desc": "",
+    "dev": {
+     "physical": "Gluing builds fine motor skills.",
+     "cognitive": "Counts the letters in their name.",
+     "language": "Says each letter of their name."
+    },
+    "why": "Adding a feather for every letter makes a child's name something they can see and count.",
+    "desc": "Children glue one construction paper feather onto a paper plate for each letter in their name. They finish the turkey with googly eyes, an orange triangle beak, and a red wattle.",
     "supplies": [
      "White paper plate, Orange, red, and brown construction paper (Cut into feathers, there should be one feather for EACH letter in each childs name), Liquid Glue, Googly eyes, Orange construction paper (Cut into triangles to represent turkey’s beak), Red construction paper (Cut into shape to represent turkey’s wattle)"
     ],
@@ -3405,7 +3542,12 @@ window.THANKFUL=[
    },
    {
     "name": "Piece of Pie",
-    "desc": "",
+    "dev": {
+     "physical": "Gluing squares builds fine motor skills.",
+     "cognitive": "Builds a slice from simple pieces."
+    },
+    "why": "Making a paper slice of pie builds fine motor skills and connects to a Thanksgiving favorite.",
+    "desc": "Children glue orange tissue paper or construction paper squares onto a triangle-shaped paper plate to make a slice of pie. They top it with a cotton ball to represent whipped cream.",
     "supplies": [
      "Paper plate cut into shape of triangle (One per child), Orange tissue paper or construction paper (Cut into squares) Liquid glue, Cotton balls (One per child to represent whipped cream)"
     ],
@@ -3413,7 +3555,12 @@ window.THANKFUL=[
    },
    {
     "name": "Turkey Headbands",
-    "desc": "",
+    "dev": {
+     "physical": "Gluing and placing shapes build fine motor skills.",
+     "cognitive": "Builds a face from circles and triangles."
+    },
+    "why": "Wearing a turkey they made themselves gives children pride in their work.",
+    "desc": "Children glue a turkey face onto a brown paper strip: two white circles with smaller black circles for eyes, an orange triangle beak, and yellow, red, and orange paper leaves for feathers. The teacher fits the finished headband around each child's head.",
     "supplies": [
      "Brown construction paper (Cut into strips to later be turned into headband that fits around childs head), White construction paper (Cut into big circles, about the size of your palm, with 2 for each child), Orange construction paper (Cut into shape of triangle to represent turkey’s beak), Black construction paper (Cut into smaller circles than the white, about half of the size, 2 for each child), Yellow, red and orange consutrction paper (Cut into leaves, about 3-4 for each child), Liquid Glue"
     ],
@@ -3424,29 +3571,61 @@ window.THANKFUL=[
    {
     "name": "First, Next and Last",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Puts events in order.",
+     "language": "Uses \"first,\" \"next,\" and \"last.\"",
+     "emotional": "Connects gifts to saying thank you."
+    },
+    "why": "Sequencing a thank-you story builds story order and shows why we say thank you.",
     "desc": "Children will sequence three pictures showing someone receiving a gift, opening it and saying thank you.",
-    "supplies": [],
+    "supplies": [
+     "Three picture cards: receiving a gift, opening it, and saying thank you"
+    ],
     "img": "../media/activities/thankful/threes_act1.webp"
    },
    {
     "name": "Match the Beginning Sound",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Matches sounds to letters.",
+     "language": "Listens for beginning sounds."
+    },
+    "why": "Hearing the first sound in a word is an early step toward reading.",
     "desc": "Teachers lay the letter cards across the table and hold up one picture at a time. Children say the word together, then listen for the beginning sound and place the picture under the matching letter.",
-    "supplies": [],
+    "supplies": [
+     "Letter cards",
+     "Picture cards"
+    ],
     "img": "../media/activities/thankful/threes_act2.webp"
    },
    {
     "name": "Match My Mittens",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Matches by color and pattern.",
+     "language": "Talks about why warm clothes matter.",
+     "emotional": "Feels thankful for warm clothes."
+    },
+    "why": "Matching mitten pairs builds visual matching and starts talk about being thankful for warm clothes.",
     "desc": "Children will match pairs of mittens according to their colors, patterns, and designs. Children will discuss why they are thankful for clothing that keeps them warm.",
-    "supplies": [],
+    "supplies": [
+     "Pairs of mittens in different colors, patterns, and designs"
+    ],
     "img": "../media/activities/thankful/threes_act3.webp"
    },
    {
     "name": "Thankful Patterns",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Completes AB patterns.",
+     "language": "Says the pattern aloud."
+    },
+    "why": "Finishing a simple AB pattern builds early math thinking with pictures of things we are thankful for.",
     "desc": "Children will complete simple AB patterns using pictures of hearts, houses, families and food.",
-    "supplies": [],
+    "supplies": [
+     "Picture cards: hearts, houses, families, and food",
+     "Strip or mat to build each pattern on"
+    ],
     "img": "../media/activities/thankful/threes_act4.webp"
    }
   ]
@@ -3468,6 +3647,13 @@ window.THANKFUL=[
   ],
   "steam": {
    "name": "The Thankful Friendship Bridge",
+   "dev": {
+    "physical": "Balancing and taping build fine motor skills.",
+    "cognitive": "Predicts and tests how much a bridge can hold.",
+    "social": "Shares materials and takes turns.",
+    "emotional": "Expresses thanks for classmates."
+   },
+   "why": "Building a bridge for two toy friends is real engineering and a lesson in teamwork and gratitude.",
    "desc": "Children will work collaboratively to design and construct a bridge connecting two toy friends. They will experiment with different materials, test the strength of their bridges by placing toy figures on them, and make predictions about how much weight their structures can support. Children will practice sharing materials, taking turns, helping one another, and expressing gratitude toward their classmates. This activity will strengthen engineering skills, problem-solving, critical thinking, cooperation, and mathematical reasoning while emphasizing the importance of friendship and being thankful for others.",
    "supplies": [
     "Craft sticks, Paper cups, Cardboard, Building blocks, Small toy figures, Masking tape"
@@ -3477,7 +3663,13 @@ window.THANKFUL=[
   "crafts": [
    {
     "name": "‘’I am Thankful’’ Turkey Hats",
-    "desc": "",
+    "dev": {
+     "physical": "Gluing and writing build fine motor skills.",
+     "cognitive": "Thinks of things they are thankful for.",
+     "language": "Says \"I am thankful for...\""
+    },
+    "why": "Writing what they are thankful for on a hat they wear makes gratitude personal and proud.",
+    "desc": "Children build a turkey hat on a brown paper headband, gluing on two white circles with smaller black circles for eyes, an orange triangle beak, and yellow, red, and orange paper leaves. With a marker, they write or tell the teacher what they are thankful for.",
     "supplies": [
      "Brown construction paper (Cut into strips to later be turned into headband that fits around childs head), White construction paper (Cut into big circles, about the size of your palm, with 2 for each child), Orange construction paper (Cut into shape of triangle to represent turkey’s beak), Black construction paper (Cut into smaller circles than the white, about half of the size, 2 for each child), Yellow, red and orange consutrction paper (Cut into leaves, about 3-4 for each child), Liquid Glue, Marker"
     ],
@@ -3485,7 +3677,13 @@ window.THANKFUL=[
    },
    {
     "name": "A Plate Full of Gratitude",
-    "desc": "",
+    "dev": {
+     "physical": "Cutting and gluing build fine motor skills.",
+     "cognitive": "Chooses what matters most to them.",
+     "language": "Names and explains what they are thankful for."
+    },
+    "why": "Filling a plate with pictures of what they love turns gratitude into something children can see and talk about.",
+    "desc": "Children choose 6–10 printed pictures of things they are thankful for and add magazine cutouts, then glue them onto a white paper plate. They decorate with markers and crayons, and the plate carries the printed label \"A Plate Full of Gratitude.\"",
     "supplies": [
      "1 white, 9-inch paper plate, 6–10 printed pictures of things children may be thankful for, Assorted magazine cutouts, Colored construction paper, Washable markers and crayons, Glue stick, Child-safe scissors, Printed label reading “A Plate Full of Gratitude” (Everything is per child)"
     ],
@@ -3493,7 +3691,13 @@ window.THANKFUL=[
    },
    {
     "name": "Thankful Handprint Wreath",
-    "desc": "",
+    "dev": {
+     "physical": "Tracing and cutting build scissor skills.",
+     "cognitive": "Plans a color pattern around a ring.",
+     "emotional": "Feels proud of what their hands made."
+    },
+    "why": "Tracing and cutting their own hands builds scissor skills and makes a keepsake of thankfulness.",
+    "desc": "Children trace their hands on red, orange, yellow, and brown construction paper and cut out 6–8 handprints. They glue the handprints around a paper plate with the center removed to make a wreath, then add the printed \"I Am Thankful\" label and a ribbon for hanging.",
     "supplies": [
      "1 large paper plate with the center removed, Red, orange, yellow, and brown construction paper, 6–8 traced handprint cutouts, Pencil for tracing hands, Child-safe scissors, Glue stick, Washable markers, 8-inch piece of ribbon for hanging, Printed label reading “I Am Thankful” (Everything is per child)"
     ],
@@ -3504,29 +3708,63 @@ window.THANKFUL=[
    {
     "name": "What Are We Thankful For? – Graphing",
     "group": "Large group",
+    "dev": {
+     "cognitive": "Counts and compares most, least, and equal.",
+     "language": "Uses \"most,\" \"least,\" and \"equal.\"",
+     "social": "Shares what they are thankful for."
+    },
+    "why": "Graphing real answers from the class makes counting and comparing meaningful.",
     "desc": "Children will select something they are thankful for and place their response on a classroom picture graph. Together, children will count and compare the results to determine which category has the most, least or equal number of responses.",
-    "supplies": [],
+    "supplies": [
+     "Classroom picture graph",
+     "Picture cards for each thing children can be thankful for"
+    ],
     "img": "../media/activities/thankful/fours_act1.webp"
    },
    {
     "name": "Solid and Flat Shapes",
     "group": "Small group",
+    "dev": {
+     "physical": "Handles and turns objects to examine them.",
+     "cognitive": "Tells flat shapes from solid shapes.",
+     "language": "Uses words like flat and solid."
+    },
+    "why": "Handling real objects helps children see the difference between flat shapes and solid shapes.",
     "desc": "Children will identify and differentiate between two-dimensional and three- dimensional shapes by examining familiar objects, such as a ball, book, gift box and plate.",
-    "supplies": [],
+    "supplies": [
+     "Familiar objects: a ball, book, gift box, and plate",
+     "Two sorting mats for flat (2D) and solid (3D) shapes"
+    ],
     "img": "../media/activities/thankful/fours_act2.webp"
    },
    {
     "name": "Thankful Syllable Sorting",
     "group": "Small group",
+    "dev": {
+     "physical": "Claps to feel each syllable.",
+     "cognitive": "Counts syllables and sorts.",
+     "language": "Breaks words into syllables."
+    },
+    "why": "Clapping syllables builds the sound awareness that supports reading.",
     "desc": "Children will clap the syllables in theme-related words such as home, family, friendship, teacher, kindness and gratitude. They will sort the corresponding pictures to a picture card with the same number.",
-    "supplies": [],
+    "supplies": [
+     "Picture cards for words such as home, family, friendship, teacher, kindness, and gratitude",
+     "Number cards 1, 2, and 3"
+    ],
     "img": "../media/activities/thankful/fours_act3.webp"
    },
    {
     "name": "Thankful Compound Words",
     "group": "Large group",
+    "dev": {
+     "cognitive": "Combines and separates word parts.",
+     "language": "Builds and says compound words."
+    },
+    "why": "Putting two small words together to make a new one builds vocabulary and word awareness.",
     "desc": "Children will combine two familiar picture words to form a compound word, such as cup and cake, rain and bow, sun and flower, or play and ground. Children will also practice separating compound words into their individual parts.",
-    "supplies": [],
+    "supplies": [
+     "Picture cards for word parts (cup and cake, rain and bow, sun and flower, play and ground)"
+    ],
     "img": "../media/activities/thankful/fours_act4.webp"
    }
   ]
@@ -3550,6 +3788,12 @@ window.WINTER=[
   ],
   "steam": {
    "name": "Ice Painting",
+   "dev": {
+    "physical": "Sliding ice builds arm and hand control.",
+    "cognitive": "Sees ice melt into color.",
+    "language": "Hears cold, ice, and melting."
+   },
+   "why": "Painting with ice shows how a solid turns to liquid and builds winter words.",
    "desc": "Children will explore the characteristics of ice by painting with frozen, colored water. The teacher will model how to move the ice across the paper, encouraging children to observe the colorful marks created as the ice melts. Children will explore temperature, texture, and color while discovering how ice changes from a solid to a liquid as it warms. The teacher will introduce winter-related vocabulary, including cold, ice, frozen, wet, and melting.",
    "supplies": [
     "Water, Nontoxic washable finger paint, large ice cube molds, Jumbo craft sticks for handles, Thick white cardstock, Shallow sensory trays, Art smocks"
@@ -3559,7 +3803,12 @@ window.WINTER=[
   "crafts": [
    {
     "name": "My Melted Snowman",
-    "desc": "",
+    "dev": {
+     "physical": "Fingerpainting and gluing build hand control.",
+     "cognitive": "Explores how a snowman melts."
+    },
+    "why": "Fingerpainting a melted snowman puddle turns a science idea into messy art.",
+    "desc": "Children fingerpaint a white puddle of melted snow on blue cardstock. The teacher helps glue on the precut black circles, orange triangle nose, and brown paper arms to show what is left of the snowman. Smocks keep clothes clean.",
     "supplies": [
      "One sheet of blue cardstock, white nontoxic washable finger paint, large precut black paper circles, a large orange paper triangle, two brown paper arms, washable school glue, an art smock (Materials are per child)"
     ],
@@ -3567,7 +3816,12 @@ window.WINTER=[
    },
    {
     "name": "Finger-Painted Winter Tree",
-    "desc": "",
+    "dev": {
+     "physical": "Dabbing builds finger strength.",
+     "cognitive": "Notices how snow covers the branches."
+    },
+    "why": "Dabbing snow onto a bare tree builds finger control and shows how winter looks.",
+    "desc": "Children use their fingers to dab white paint onto a bare tree outline printed on blue cardstock, adding snow to the branches. A shallow tray holds the paint, and smocks keep clothes clean.",
     "supplies": [
      "A printed bare tree outline on blue cardstock, white washable finger paint, a shallow paint tray, an art smock (Materials are per child)"
     ],
@@ -3575,7 +3829,13 @@ window.WINTER=[
    },
    {
     "name": "Sponge-Painted Polar Bear",
-    "desc": "",
+    "dev": {
+     "physical": "Gripping and dabbing a sponge build hand control.",
+     "cognitive": "Learns that polar bears are white.",
+     "language": "Hears polar bear and fur."
+    },
+    "why": "Sponge painting gives polar bear fur a soft texture and builds grip.",
+    "desc": "Children dab white paint onto a large polar bear outline on blue cardstock using a large soft sponge, giving the bear fluffy white fur. A shallow tray holds the paint, and smocks keep clothes clean.",
     "supplies": [
      "One large polar bear outline printed on blue cardstock, white washable paint, a large soft sponge, a shallow paint tray, an art smock"
     ],
@@ -3586,29 +3846,63 @@ window.WINTER=[
    {
     "name": "Feed the Penguins",
     "group": "Small group",
+    "dev": {
+     "physical": "Placing cutouts builds hand control.",
+     "cognitive": "Counts one to three: one fish for each penguin.",
+     "language": "Hears penguin, fish, and counting."
+    },
+    "why": "Feeding penguins one fish at a time introduces one-to-one counting.",
     "desc": "Children will place large fish cutouts beside illustrated penguins while the teacher models counting from one to three, introducing one-to-one correspondence.",
-    "supplies": [],
+    "supplies": [
+     "Illustrated penguins",
+     "Large fish cutouts"
+    ],
     "img": "../media/activities/winter/ones_act1.webp"
    },
    {
     "name": "Colorful Winter Hats",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Matches colors.",
+     "language": "Hears color words."
+    },
+    "why": "Matching hats to colors builds early color recognition.",
     "desc": "Children will match winter hat cutouts to corresponding colored backgrounds, developing beginning color recognition and matching skills.",
-    "supplies": [],
+    "supplies": [
+     "Winter hat cutouts in different colors",
+     "Colored backgrounds to match each hat"
+    ],
     "img": "../media/activities/winter/ones_act2.webp"
    },
    {
     "name": "Rescue the Winter Animals",
     "group": "Large group",
+    "dev": {
+     "physical": "Pulling fabric and moving like animals build body control.",
+     "cognitive": "Finds hidden animals.",
+     "language": "Learns animal names."
+    },
+    "why": "Uncovering hidden animals is a game of surprise that builds animal names and movement.",
     "desc": "Children will uncover large toy winter animals hidden underneath pieces of fabric. As each animal is discovered, the teacher will introduce its name and encourage children to imitate its movements.",
-    "supplies": [],
+    "supplies": [
+     "Large toy winter animals",
+     "Pieces of fabric to hide them under"
+    ],
     "img": "../media/activities/winter/ones_act3.webp"
    },
    {
     "name": "Wash the Polar Bear",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Follows one-step directions.",
+     "language": "Names feet, nose, and tummy."
+    },
+    "why": "Pretend washing builds body-part words and listening to directions.",
     "desc": "Children will pretend to wash a toy polar bear while following simple directions, such as wash its feet, wash its nose, and wash its tummy. This activity will strengthen body-part recognition and receptive language.",
-    "supplies": [],
+    "supplies": [
+     "Toy polar bear",
+     "Washcloth or sponge"
+    ],
     "img": "../media/activities/winter/ones_act4.webp"
    }
   ]
@@ -3630,6 +3924,12 @@ window.WINTER=[
   ],
   "steam": {
    "name": "Building a Snow Shelter",
+   "dev": {
+    "physical": "Stacking and balancing build hand control.",
+    "cognitive": "Tries again when a shelter falls.",
+    "language": "Hears inside, outside, tall, and short."
+   },
+   "why": "Building a shelter for toy animals explores why animals need warm homes in winter.",
    "desc": "Children will explore how animals find shelter during cold winter weather by constructing miniature snow shelters using different building blocks. The teacher will encourage children to stack, arrange, and balance the blocks to create a shelter large enough for their toy animals. Children will experiment with different building arrangements and rebuild their structures if they fall. The teacher will introduce vocabulary such as inside, outside, cold, warm, tall, and short while encouraging children to count the blocks they use.",
    "supplies": [
     "Large white foam building blocks, large toy polar bears and Arctic foxes, and pictures of snowy animal shelters."
@@ -3639,7 +3939,12 @@ window.WINTER=[
   "crafts": [
    {
     "name": "Cotton Ball Snowman",
-    "desc": "",
+    "dev": {
+     "physical": "Pinching and gluing cotton balls build hand strength.",
+     "cognitive": "Builds a snowman from parts."
+    },
+    "why": "Gluing fluffy cotton balls gives snow a real texture and builds a pincer grasp.",
+    "desc": "Children glue large cotton balls onto a snowman template printed on blue cardstock, then add the precut black eyes and buttons, an orange paper carrot nose, two brown paper arms, and a black paper hat. An adult supervises the cotton balls.",
     "supplies": [
      "One large snowman template printed on blue cardstock, large cotton balls for supervised use, large precut black construction paper eyes and buttons, an orange paper carrot nose, two brown paper arms, a black paper hat, and nontoxic washable school glue. (Materials are per child)"
     ],
@@ -3647,7 +3952,12 @@ window.WINTER=[
    },
    {
     "name": "Handprint Winter Tree",
-    "desc": "",
+    "dev": {
+     "physical": "Pressing a hand and dabbing build hand control.",
+     "cognitive": "Sees a handprint become a tree."
+    },
+    "why": "Turning a handprint into a tree and dabbing on snow is a fun way to show how winter looks.",
+    "desc": "Children press a brown-painted handprint onto blue cardstock to make the tree, with a soft paintbrush to put the paint on their hands. Then they dab on white paint snow with a large sponge. Smocks keep clothes clean.",
     "supplies": [
      "One sheet of blue cardstock, brown and white washable paint, a soft paintbrush, a large sponge, a shallow paint tray, an art smock (Materials are per child)"
     ],
@@ -3655,7 +3965,13 @@ window.WINTER=[
    },
    {
     "name": "Decorate My Winter Hat",
-    "desc": "",
+    "dev": {
+     "physical": "Coloring and gluing build hand control.",
+     "cognitive": "Explores soft, fuzzy, and smooth textures.",
+     "language": "Names hat, warm, and colors."
+    },
+    "why": "Decorating a hat with different textures explores what keeps us warm.",
+    "desc": "Children decorate a large winter hat template with crayons, then glue on tissue paper, felt, and fleece pieces. They finish it with a precut paper pom-pom for the top of the hat.",
     "supplies": [
      "One large winter hat template printed on cardstock, assorted washable crayons, large colorful tissue paper pieces, large felt and fleece pieces, a precut paper pom-pom for the top of the hat, and washable school glue. (Materials are per child)"
     ],
@@ -3666,28 +3982,61 @@ window.WINTER=[
    {
     "name": "Dress the Snowman",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Follows one-step directions.",
+     "language": "Names hat and scarf."
+    },
+    "why": "Dressing a snowman builds winter clothing words and listening skills.",
     "desc": "Children will dress a large snowman cutout by following simple verbal directions, such as “Put on the hat” or “Find the scarf.” Children will practice identifying winter clothing and following one-step directions.",
-    "supplies": [],
+    "supplies": [
+     "Large snowman cutout",
+     "Winter clothing cutouts (hat, scarf)"
+    ],
     "img": "../media/activities/winter/twos_act1.webp"
    },
    {
     "name": "Snowman Button Counting",
     "group": "Small group",
+    "dev": {
+     "physical": "Placing buttons builds hand control.",
+     "cognitive": "Counts one to five.",
+     "language": "Says each number while counting."
+    },
+    "why": "Placing buttons one at a time builds one-to-one counting.",
     "desc": "Children will place one to five large button cutouts onto illustrated snowmen. The teacher will model counting each button as it is placed.",
-    "supplies": [],
+    "supplies": [
+     "Illustrated snowmen",
+     "Large button cutouts (1 to 5)"
+    ],
     "img": "../media/activities/winter/twos_act2.webp"
    },
    {
     "name": "Snowman Puzzle Matching",
     "group": "Small group",
+    "dev": {
+     "physical": "Turning and fitting pieces build hand control.",
+     "cognitive": "Matches shapes and body parts."
+    },
+    "why": "Simple snowman puzzles build shape matching and problem solving.",
     "desc": "Children will assemble simple two- or three-piece snowman puzzles, matching corresponding shapes and body parts.",
-    "supplies": [],
+    "supplies": [
+     "Two- and three-piece snowman puzzles"
+    ],
     "img": "../media/activities/winter/twos_act3.webp"
    },
    {
     "name": "Frozen Color Mixing",
+    "dev": {
+     "physical": "Pushing ice builds arm control.",
+     "cognitive": "Sees colors mix as ice melts.",
+     "language": "Hears cold, melt, and color words."
+    },
+    "why": "Watching colored ice melt and mix shows how colors combine.",
     "desc": "Children will move large blocks of differently colored ice around a shallow tray with teacher assistance. They will observe the colors combining as the ice melts.",
-    "supplies": [],
+    "supplies": [
+     "Large blocks of differently colored ice",
+     "Shallow tray"
+    ],
     "img": "../media/activities/winter/twos_act4.webp"
    }
   ]
@@ -3707,6 +4056,12 @@ window.WINTER=[
   ],
   "steam": {
    "name": "Winter Ice Exploration",
+   "dev": {
+    "physical": "Pouring and scooping build hand control.",
+    "cognitive": "Observes how water and salt change ice.",
+    "language": "Uses cold, hard, and slippery."
+   },
+   "why": "Pouring colored water and salt on ice shows how ice melts and builds science words.",
    "desc": "Children will explore ice through a fun, hands-on winter STEAM experience! Place ice cubes and small plastic winter animals inside a tray. Encourage children to touch, observe, and describe how the ice feels (cold, hard, slippery).Invite children to use droppers or small cups to pour room temperature, colored water over the ice and watch what happens. Add a little salt and observe how it changes the ice. Encourage children to use spoons to help free the frozen animals.",
    "supplies": [
     "Ice cubes, Small plastic containers or trays, Room remperature water, Droppers or small cups, Blue food coloring, Plastic winter-themed animals, Salt, Small spoons"
@@ -3716,7 +4071,13 @@ window.WINTER=[
   "crafts": [
    {
     "name": "My Melted Snowman",
-    "desc": "",
+    "dev": {
+     "physical": "Painting and gluing build fine motor skills.",
+     "cognitive": "Thinks about why a snowman melts.",
+     "language": "Tells why their snowman melted."
+    },
+    "why": "Finishing \"My snowman was melted because...\" gets children telling their own story about melting.",
+    "desc": "Children paint a white puddle on blue paper to show a melted snowman, then glue on the black paper top hat, orange paper carrot nose, and red paper scarf and sprinkle on silver glitter. With the teacher, they finish the sentence \"My snowman was melted because...\"",
     "supplies": [
      "Blue paper (8.5x11), Cut out saying “My snowman was melted because…” (1 for each child, to be filled out by teacher with children), Black construction paper top hats (1 for each child), Orange construction paper carrot nose (1 for each child), Red construction paper scarf (1 for each child), White paint, Paint brushes, Silver glitter"
     ],
@@ -3724,7 +4085,13 @@ window.WINTER=[
    },
    {
     "name": "P is for Penguin",
-    "desc": "",
+    "dev": {
+     "physical": "Gluing shapes builds fine motor skills.",
+     "cognitive": "Turns the letter P into a penguin.",
+     "language": "Hears \"P is for penguin.\""
+    },
+    "why": "Turning P into a penguin helps the letter shape stick.",
+    "desc": "Children glue a black paper letter P onto blue paper labeled \"P is for Penguin.\" Then they add a white paper semi-circle, an orange triangle beak, two orange paper feet, and googly eyes to turn the P into a penguin.",
     "supplies": [
      "Blue paper (8.5x11) labeled ‘’P is for Penguin’’, Black construction paper letter P (about half the size of the blue paper), Orange construction paper (Cut into trianlges to resemble beak, and cut into the shape of the penguins feet (2 per child), White construction paper Semi-circle (About the size of the black letter P), Googley eyes, Liquid glue"
     ],
@@ -3732,7 +4099,13 @@ window.WINTER=[
    },
    {
     "name": "Frosty the Snowman",
-    "desc": "",
+    "dev": {
+     "physical": "Pulling and gluing cotton builds fine motor skills.",
+     "cognitive": "Builds a snowman from parts.",
+     "language": "Names snowman parts."
+    },
+    "why": "Building Frosty from cotton balls and paper pieces builds fine motor control and snowman words.",
+    "desc": "Children glue cotton balls onto blue or purple construction paper to build a snowman. They add the precut paper hat, scarf, nose, and buttons, and finish with googly eyes.",
     "supplies": [
      "Construction paper (blue or purple), Cotton balls, Accessories precut from construction paper (hat, scarf, nose, and buttons), Googley eyes, Liquid glue"
     ],
@@ -3743,29 +4116,61 @@ window.WINTER=[
    {
     "name": "Winter Picture Sequencing",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Puts events in order.",
+     "language": "Uses \"first,\" \"next,\" and \"last.\""
+    },
+    "why": "Ordering three pictures builds story sequencing and the words first, next, and last.",
     "desc": "Children will arrange three illustrated cards in the correct order to demonstrate winter-related activities, such as building a snowman or getting dressed for cold weather. Children will practice using the words first, next, and last.",
-    "supplies": [],
+    "supplies": [
+     "Sets of three illustrated cards (such as building a snowman or getting dressed for cold weather)"
+    ],
     "img": "../media/activities/winter/threes_act1.webp"
    },
    {
     "name": "Snowflake Letter Matching",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Matches uppercase letters.",
+     "language": "Names letters."
+    },
+    "why": "Matching snowflake letters builds letter recognition.",
     "desc": "Children will match uppercase letters printed on snowflakes to corresponding letters on a winter-themed letter board.",
-    "supplies": [],
+    "supplies": [
+     "Snowflake cutouts printed with uppercase letters",
+     "Winter-themed letter board"
+    ],
     "img": "../media/activities/winter/threes_act2.webp"
    },
    {
     "name": "Shortest to Tallest Snowmen",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Compares and orders by height.",
+     "language": "Uses short, tall, and tallest."
+    },
+    "why": "Lining up snowmen from shortest to tallest builds early measuring and comparing.",
     "desc": "Children will arrange snowman cutouts from shortest to tallest, developing early measurement and comparison skills.",
-    "supplies": [],
+    "supplies": [
+     "Snowman cutouts in different heights"
+    ],
     "img": "../media/activities/winter/threes_act3.webp"
    },
    {
     "name": "Winter Prepositions of Place",
     "group": "Small group",
+    "dev": {
+     "physical": "Moves cutouts to follow directions.",
+     "cognitive": "Understands position words.",
+     "language": "Uses above, below, beside, and behind."
+    },
+    "why": "Moving a penguin above, beside, or inside builds position words children use every day.",
     "desc": "Children will move a snowman or penguin cutout according to verbal directions, practicing prepositions such as above, below, beside, behind, inside, and in front of.",
-    "supplies": [],
+    "supplies": [
+     "Snowman cutout",
+     "Penguin cutout",
+     "A box and other objects to place the cutouts around"
+    ],
     "img": "../media/activities/winter/threes_act4.webp"
    }
   ]
@@ -3787,6 +4192,13 @@ window.WINTER=[
   ],
   "steam": {
    "name": "Designing a Winter Animal Shelter",
+   "dev": {
+    "physical": "Building and taping build fine motor skills.",
+    "cognitive": "Predicts and tests which materials protect best.",
+    "language": "Explains why a design worked.",
+    "social": "Works together to build and improve."
+   },
+   "why": "Designing shelters and testing them against wind is real engineering that builds prediction and teamwork.",
    "desc": "Children will become engineers by designing and constructing shelters to protect winter animals from cold winds. Children will explore different materials, make predictions about which materials will provide the best protection, and work collaboratively to build their shelters. The teacher will use a handheld fan to simulate winter winds and test the stability of each structure. Children will observe the results, discuss which designs were most successful, and make improvements to their shelters.",
    "supplies": [
     "Large building blocks, cardboard pieces, craft sticks, cotton fabric, felt, aluminum foil, large toy winter animals, white construction paper, masking tape, and a handheld fan operated by the teacher."
@@ -3796,7 +4208,13 @@ window.WINTER=[
   "crafts": [
    {
     "name": "My Melted Snowman",
-    "desc": "",
+    "dev": {
+     "physical": "Painting and gluing build fine motor skills.",
+     "cognitive": "Gives a reason why a snowman melts.",
+     "language": "Tells a complete idea."
+    },
+    "why": "Explaining why their snowman melted builds reasoning and storytelling.",
+    "desc": "Children paint a white puddle on blue paper to show a melted snowman, then glue on the black paper top hat, orange paper carrot nose, and red paper scarf and sprinkle on silver glitter. With the teacher, they finish the sentence \"My snowman was melted because...\" with their own idea.",
     "supplies": [
      "Blue paper (8.5x11), Cut out saying “My snowman was melted because…” (1 for each child, to be filled out by teacher with children), Black construction paper top hats (1 for each child), Orange construction paper carrot nose (1 for each child), Red construction paper scarf (1 for each child), White paint, Paint brushes, Silver glitter"
     ],
@@ -3804,7 +4222,12 @@ window.WINTER=[
    },
    {
     "name": "Q-tip Painted Winter Tree",
-    "desc": "",
+    "dev": {
+     "physical": "Holding a Q-tip builds the pencil grip.",
+     "cognitive": "Notices how snow lands on branches."
+    },
+    "why": "Painting with Q-tips builds the finger control needed for writing.",
+    "desc": "Children glue a brown paper tree trunk onto dark blue paper labeled \"Q-tip Painted Tree.\" Then they dip Q-tips into white paint and dab on snow.",
     "supplies": [
      "Dark blue paper (8.5x11) labeled “Q-tip Painted Tree”, Brown construction paper tree trunk cutout (1 for each child, roughly the size of the dark blue paper), Q-tips, White paint"
     ],
@@ -3812,7 +4235,13 @@ window.WINTER=[
    },
    {
     "name": "Snowman Numbers 1-5",
-    "desc": "",
+    "dev": {
+     "physical": "Gluing and coloring build fine motor skills.",
+     "cognitive": "Puts numbers 1 to 5 in order.",
+     "language": "Says numbers while placing them."
+    },
+    "why": "Putting snowballs in number order builds number sense and counting to five.",
+    "desc": "Children glue the snowman's head, top hat, and five snowballs labeled 1–5 onto the precut snowman body in number order. They color the snowman with crayons.",
     "supplies": [
      "Snowman body printable (Precut for students), Includes the following for each student: Snowman head with face, Top hat, five snowballs labeled 1-5; Various colors of crayons, Glue sticks"
     ],
@@ -3823,29 +4252,64 @@ window.WINTER=[
    {
     "name": "Winter Words Beginning Sound",
     "group": "Large group",
+    "dev": {
+     "cognitive": "Matches beginning sounds to letters.",
+     "language": "Says beginning sounds and guesses words."
+    },
+    "why": "Using picture clues to find a missing first letter connects sounds to letters for reading.",
     "desc": "During large group, students will look at various words without their first letter next to different pictures. Based off pictures next to the word, students will guess what the word is. Then, they will make the beginning sound of that word, and identify the letter that should be at the beginning of the word.",
-    "supplies": [],
+    "supplies": [
+     "Word cards with the first letter missing, each next to a winter picture",
+     "Letter cards for the missing beginning letters"
+    ],
     "img": "../media/activities/winter/fours_act1.webp"
    },
    {
     "name": "Feed The Penguin",
     "group": "Small group",
+    "dev": {
+     "physical": "Squeezing jumbo tweezers builds finger strength.",
+     "cognitive": "Matches the number to the number of fish."
+    },
+    "why": "Counting fish to match each penguin's number builds counting and finger strength.",
     "desc": "During small group, students will use jumbo tweezers to feed the “fish” to the penguin. Each penguin around the table will have a different number. Students must match that number to the number of fish they feed the penguin.",
-    "supplies": [],
+    "supplies": [
+     "Penguins, each with a different number",
+     "Paper \"fish\"",
+     "Jumbo tweezers"
+    ],
     "img": "../media/activities/winter/fours_act2.webp"
    },
    {
     "name": "Sort The Penguins: Shortest to Tallest",
     "group": "Small group",
+    "dev": {
+     "cognitive": "Orders by height and finds shortest, middle, and tallest.",
+     "language": "Uses shortest, middle, and tallest.",
+     "social": "Works together in groups of 2–3."
+    },
+    "why": "Ordering penguins by height builds comparison skills and teamwork.",
     "desc": "During small group, students will sort penguins into correct order based on shortest to tallest. Students will work together in groups of 2-3 to arrange the penguins in the correct order, and be able to identify the shortest, the tallest, and the penguin that is in the middle,",
-    "supplies": [],
+    "supplies": [
+     "Penguin cutouts in different heights"
+    ],
     "img": "../media/activities/winter/fours_act3.webp"
    },
    {
     "name": "Snowball Alphabet Sorting",
     "group": "Small group",
+    "dev": {
+     "physical": "Placing snowballs builds hand control.",
+     "cognitive": "Matches uppercase and lowercase letters.",
+     "language": "Names letters."
+    },
+    "why": "Matching snowball letters builds letter recognition, from uppercase to lowercase.",
     "desc": "During small group, there will be alphabet cards that are labeled with letters A-P In the middle of the table. Scattered around, will be “snowball” cut outs of those same letters, either uppercase or lowercase, with one letter in each snowball. Students will match snowball to the snowy field picture based off the letter that is listed.",
-    "supplies": [],
+    "supplies": [
+     "Alphabet cards labeled A–P",
+     "Snowball cutouts, each with one uppercase or lowercase letter",
+     "Snowy field picture"
+    ],
     "img": "../media/activities/winter/fours_act4.webp"
    }
   ]

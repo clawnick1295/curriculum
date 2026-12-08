@@ -4584,3 +4584,644 @@ window.WINTER=[
   ]
  }
 ];
+
+/* Bear Hibernation (week 16): from Amy's PDFs (text relayed verbatim 12/8/2026), wording copied as written */
+window.BEARS=[
+ {
+  "id": "bears-ones",
+  "age": "Ones",
+  "ageId": "ones",
+  "theme": "Bear Hibernation",
+  "short": "Bear Hibernation",
+  "letter": "Qq",
+  "overview": "",
+  "circle": "During circle time, children will be introduced to bear hibernation through pictures of bears, caves, and snowy environments. The teacher will introduce simple vocabulary such as bear, sleep, cold, and cave while encouraging children to repeat words and imitate sounds. Children will pretend to be bears by crawling, stretching, and curling up to sleep. The teacher will introduce the fingerplay “Sleeping Little Bear”: “Little bear, little bear, crawl into your cave. Close your eyes, go to sleep, until a warmer day,” encouraging children to follow along with simple hand movements. Book of the Week: Bear Snores On by Karma Wilson (board book edition).",
+  "letterPlan": "Q is for Quiet: Children will be introduced to the letter Qq and the word “quiet.” The teacher will encourage children to place a finger over their lips, make a gentle “shh” sound, and pretend to tiptoe past a sleeping bear, reinforcing the connection between the letter Q and the word quiet.",
+  "objectives": [
+   "Cognitive Development: Children will explore the concept of hibernation through pictures, stories, and pretend play.",
+   "Language and Literacy: Children will listen to and become familiar with simple vocabulary such as bear, sleep, cave, and cold.",
+   "Physical Development: Children will practice gross motor skills by imitating bear movements, such as crawling, stretching, and curling up to sleep."
+  ],
+  "steam": {
+   "name": "Build a Bear Cave",
+   "dev": {
+    "emotional": "Pride in making a cozy cave.",
+    "physical": "Stacking blocks builds hand and arm control.",
+    "cognitive": "Explores how a cave shelters a bear.",
+    "language": "Hears cave, bear, and sleep."
+   },
+   "why": "Building a cave for a plush bear introduces shelter and early problem-solving.",
+   "desc": "Children will explore building caves for bears to hibernate in using foam blocks and cardboard boxes. With teacher assistance, children will stack and arrange materials to create shelters, place plush bears inside, and cover them with soft fabric. This activity encourages early engineering, problem-solving, sensory exploration, and fine motor development while introducing the concept of hibernation.",
+   "supplies": [
+    "Large foam blocks",
+    "small cardboard boxes",
+    "plush bears",
+    "and soft fabric"
+   ],
+   "img": "../media/activities/bears/ones_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Sponge-Painted Bear",
+    "dev": {
+     "emotional": "Joy in dabbing brown paint.",
+     "physical": "Gripping and dabbing a sponge build hand control.",
+     "cognitive": "Fills in a bear outline.",
+     "language": "Hears bear and brown."
+    },
+    "why": "Sponge painting a bear builds grip and bear vocabulary.",
+    "desc": "",
+    "supplies": [
+     "White cardstock with a bear outline",
+     "brown washable non-toxic paint",
+     "large painting sponges",
+     "and paint trays"
+    ],
+    "img": "../media/activities/bears/ones_craft1.webp"
+   },
+   {
+    "name": "Sleeping Bear in a Cave",
+    "dev": {
+     "emotional": "Calm, cozy feeling of a sleeping bear.",
+     "physical": "Gluing builds hand control.",
+     "cognitive": "Places the bear inside the cave.",
+     "language": "Hears sleep, bear, and cave."
+    },
+    "why": "Gluing a sleeping bear into a cave connects art with hibernation.",
+    "desc": "",
+    "supplies": [
+     "Brown construction paper",
+     "large pre-cut black paper cave",
+     "large printed sleeping bear cutout",
+     "and non-toxic glue sticks"
+    ],
+    "img": "../media/activities/bears/ones_craft2.webp"
+   },
+   {
+    "name": "Finger-Painted Snowy Bear Cave",
+    "dev": {
+     "emotional": "Delight in making snow with their fingers.",
+     "physical": "Finger painting builds finger strength.",
+     "cognitive": "Adds snow around a cave.",
+     "language": "Hears snow, cave, and cold."
+    },
+    "why": "Finger painting snow around a cave builds finger control and winter words.",
+    "desc": "",
+    "supplies": [
+     "Dark blue cardstock with a printed bear cave",
+     "white washable non-toxic finger paint",
+     "paint trays",
+     "and art smocks"
+    ],
+    "img": "../media/activities/bears/ones_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Where Is the Bear?",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Excitement in finding the hidden bear.",
+     "physical": "Lifting the blanket builds arm movement.",
+     "cognitive": "Learns the bear is still there when hidden.",
+     "language": "Hears where and bear."
+    },
+    "why": "Finding a hidden bear builds object permanence and early problem-solving.",
+    "desc": "Children will search for a plush bear hidden underneath a blanket, developing object permanence and early problem-solving skills.",
+    "supplies": [],
+    "img": "../media/activities/bears/ones_act1.webp"
+   },
+   {
+    "name": "Crawl to the Cave",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Adventure crawling into a cozy cave.",
+     "physical": "Crawling and curling up build coordination.",
+     "cognitive": "Follows the path to the cave.",
+     "language": "Hears crawl, cave, and sleep."
+    },
+    "why": "Crawling to a pretend cave builds coordination and body awareness.",
+    "desc": "Children will crawl or walk toward a pretend bear cave (a blanket draped over a table) and curl up like sleeping bears, strengthening coordination and body awareness. Teachers should shut off the lights and use flashlights.",
+    "supplies": [],
+    "img": "../media/activities/bears/ones_act2.webp"
+   },
+   {
+    "name": "Big Bear, Little Bear",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Interest in comparing the bears.",
+     "physical": "Holding cutouts builds hand control.",
+     "cognitive": "Compares big and small.",
+     "language": "Hears big, little, and color words."
+    },
+    "why": "Comparing bear sizes and colors introduces big and small.",
+    "desc": "Children will explore bears of two different sizes while the teacher introduces the concepts of big and small. Teachers should print out bears in different colors and sizes and use vocabulary when describing each one.",
+    "supplies": [],
+    "img": "../media/activities/bears/ones_act3.webp"
+   },
+   {
+    "name": "Put the Bear to Sleep",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Gentle care for a plush bear.",
+     "physical": "Patting and tucking build hand control.",
+     "cognitive": "Pretends to put a bear to sleep.",
+     "language": "Hears sleep, pat, and tuck."
+    },
+    "why": "Tucking a plush bear into its cave encourages nurturing and empathy.",
+    "desc": "Children will gently pat, cuddle, and tuck plush bears into their pretend caves, encouraging nurturing behaviors and empathy.",
+    "supplies": [],
+    "img": "../media/activities/bears/ones_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "bears-twos",
+  "age": "Twos",
+  "ageId": "twos",
+  "theme": "Bear Hibernation",
+  "short": "Bear Hibernation",
+  "letter": "Qq",
+  "overview": "",
+  "circle": "During circle time, children will explore the concept of hibernation by discussing how bears eat, find shelter, and rest during the winter. The teacher will introduce vocabulary such as hibernation, den, winter, and sleep using illustrated picture cards. Children will identify pictures of sleeping and awake bears and practice counting bears from one to five. The teacher will introduce the fingerplay “Bear in a Cave”: “Here is a cave, dark and deep. Here is a bear, ready to sleep. Winter comes, the snow falls down. When spring arrives, the bear walks around.” Children will imitate the movements throughout the fingerplay. Book of the Week: Bear Can't Sleep by Karma Wilson.",
+  "letterPlan": "Q is for Quilt: Children will explore the letter Qq by helping cover a hibernating bear with a quilt. The teacher will introduce the word “quilt” and encourage children to repeat the word, practice its beginning sound, and identify the letter Qq on a picture card.",
+  "objectives": [
+   "Cognitive Development: Children will develop an early understanding of hibernation by exploring how bears prepare for and rest during winter.",
+   "Language and Literacy: Children will expand their vocabulary by identifying and using words related to hibernation, such as bear, cave, winter, and sleep.",
+   "Physical Development: Children will strengthen fine and gross motor skills through bear-themed movements, sorting activities, and hands-on exploration."
+  ],
+  "steam": {
+   "name": "Going on a Bear Hunt",
+   "dev": {
+    "emotional": "Excitement on the hunt for the bear.",
+    "physical": "Stepping over obstacles builds gross motor skills.",
+    "cognitive": "Follows positional directions like over, around, and through.",
+    "language": "Hears over, around, through, and cave."
+   },
+   "why": "Traveling through a pretend forest to find a bear builds spatial awareness and positional words.",
+   "desc": "Children will participate in an interactive bear hunt by traveling through a pretend forest, crossing a river, stepping through mud, and searching for a hibernating bear inside a cave. The teacher will encourage children to explore different textures, navigate simple obstacles, and follow positional directions such as over, around, and through. This activity promotes sensory exploration, problem-solving, spatial awareness, and gross motor development while reinforcing the concept of bear hibernation.",
+   "supplies": [
+    "Plush bears",
+    "cardboard boxes to represent caves",
+    "green fabric to represent grass",
+    "blue fabric to represent water",
+    "brown fabric to represent mud",
+    "and large foam blocks"
+   ],
+   "img": "../media/activities/bears/twos_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Q is for Quilt",
+    "dev": {
+     "emotional": "Pride in a colorful quilt.",
+     "physical": "Gluing squares builds fine motor skills.",
+     "cognitive": "Fills the letter Q with a patchwork.",
+     "language": "Hears \"Q is for quilt.\""
+    },
+    "why": "Filling a Q with quilt squares helps the letter shape stick.",
+    "desc": "",
+    "supplies": [
+     "White cardstock with a large uppercase letter Q outline",
+     "large pre-cut squares of assorted colored construction paper",
+     "patterned scrapbook paper squares",
+     "soft fabric squares",
+     "non-toxic glue sticks",
+     "and crayons"
+    ],
+    "img": "../media/activities/bears/twos_craft1.webp"
+   },
+   {
+    "name": "Bear Hibernation",
+    "dev": {
+     "emotional": "Cozy feeling of a bear asleep in its cave.",
+     "physical": "Gluing tissue paper builds fine motor skills.",
+     "cognitive": "Learns that bears sleep in caves in winter.",
+     "language": "Hears hibernation, cave, and sleep."
+    },
+    "why": "Making a paper-plate cave with a sleeping bear introduces hibernation through art.",
+    "desc": "",
+    "supplies": [
+     "White paper plates",
+     "brown and black tissue paper squares",
+     "white cardstock",
+     "pre-cut sleeping bear illustrations",
+     "non-toxic washable glue",
+     "brown crayons"
+    ],
+    "img": "../media/activities/bears/twos_craft2.webp"
+   },
+   {
+    "name": "Sleeping Bear",
+    "dev": {
+     "emotional": "Pride in making a sleepy bear face.",
+     "physical": "Painting and gluing build fine motor skills.",
+     "cognitive": "Puts bear parts together: ears, paws, and muzzle.",
+     "language": "Names bear parts."
+    },
+    "why": "Building a sleeping bear face from painted and paper parts builds fine motor control and bear words.",
+    "desc": "",
+    "supplies": [
+     "White paper plates",
+     "brown washable non-toxic paint",
+     "large paintbrushes",
+     "pre-cut brown construction paper ears and paws",
+     "tan cardstock for the muzzle",
+     "black cardstock for the nose and closed eyes",
+     "non-toxic glue sticks",
+     "and art smocks"
+    ],
+    "img": "../media/activities/bears/twos_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Bear Cave Count",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Pride in getting the count right.",
+     "physical": "Placing bears builds hand control.",
+     "cognitive": "Matches the number of bears to each number.",
+     "language": "Counts aloud and names numbers."
+    },
+    "why": "Putting the right number of bears in each cave builds counting and one-to-one correspondence.",
+    "desc": "Children will count and place the corresponding number of bears inside each numbered cave, strengthening number recognition, counting skills, and one-to-one correspondence.",
+    "supplies": [],
+    "img": "../media/activities/bears/twos_act1.webp"
+   },
+   {
+    "name": "Bear hibernation",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Excitement pretending to hibernate.",
+     "physical": "Running, hiding, and curling up build gross motor skills.",
+     "cognitive": "Acts out how a bear prepares for winter.",
+     "language": "Hears hibernate, sleep, and spring."
+    },
+    "why": "Pretending to hibernate under the tables makes the idea of winter rest come alive.",
+    "desc": "Explain to students how a bear prepares and what happens when they hibernate. Then have students then act it out but giving all children 30 sec. to run around the room and collect 3 things they would like to hibernate with. Then have them all hide under the tables with flashlights and lights off and pretend to sleep. After a few seconds turn on the light and say “it’s spring time, time to wake up”!",
+    "supplies": [],
+    "img": "../media/activities/bears/twos_act2.webp"
+   },
+   {
+    "name": "Hibernating Bear Shape Matching",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Confidence in finding the right shape.",
+     "physical": "Placing shapes builds fine motor skills.",
+     "cognitive": "Matches shapes.",
+     "language": "Names circle, triangle, and square."
+    },
+    "why": "Matching shapes on a hibernating bear builds shape recognition and visual discrimination.",
+    "desc": "Children will match shape cutouts to the corresponding shapes displayed on laminated hibernating bears, strengthening shape recognition, visual discrimination, and fine motor skills.",
+    "supplies": [],
+    "img": "../media/activities/bears/twos_act3.webp"
+   },
+   {
+    "name": "Hibernating Bear Sensory Box",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Curiosity about new textures.",
+     "physical": "Digging and tucking build hand control.",
+     "cognitive": "Explores leaves, pinecones, and a cave.",
+     "language": "Hears leaves, pinecone, cave, and hibernate."
+    },
+    "why": "Exploring a forest sensory bin and tucking in a bear builds sensory awareness and imaginative play.",
+    "desc": "Children will explore a sensory bin made from recycled cardboard and filled with dried leaves, large pinecones, and a pretend bear cave. They will explore different textures and tuck a toy bear inside the cave to hibernate, encouraging sensory exploration, vocabulary development, and imaginative play under teacher supervision.",
+    "supplies": [],
+    "img": "../media/activities/bears/twos_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "bears-threes",
+  "age": "Threes",
+  "ageId": "threes",
+  "theme": "Bear Hibernation",
+  "short": "Bear Hibernation",
+  "letter": "Qq",
+  "overview": "",
+  "circle": "During circle time, children will discuss what hibernation means, why bears hibernate, and how they prepare for the winter months. The teacher will introduce vocabulary such as hibernation, shelter, den, and seasons. Children will participate in a sequencing activity using illustrated cards to arrange the stages of hibernation: eating food, finding a den, resting during winter, and waking up in spring. The teacher will introduce the fingerplay “Five Little Bears”: “Five little bears getting ready to sleep, inside their den, cozy and deep. Snowflakes fall and cold winds blow, when spring arrives, out they go!” Children will follow along using their fingers and body movements. Book of the Week: Time to Sleep by Denise Fleming.",
+  "letterPlan": "Q is for Quiet – Letter Hunt: Children will search for uppercase Q and lowercase q cards hidden around the classroom. They will quietly collect the letters and place them inside a pretend bear cave without waking the hibernating bear.",
+  "objectives": [
+   "Scientific Inquiry: Children will explore why bears hibernate and how seasonal changes affect animal behaviors.",
+   "Language and Literacy: Children will expand their vocabulary and demonstrate comprehension through hibernation-themed stories, discussions, and sequencing activities.",
+   "Mathematical Thinking: Children will develop counting, sorting, matching, and pattern recognition skills through hands-on bear-themed activities."
+  ],
+  "steam": {
+   "name": "Keep the Bear Warm",
+   "dev": {
+    "emotional": "Pride in keeping the bear warm.",
+    "physical": "Building dens builds fine motor skills.",
+    "cognitive": "Predicts and tests which material insulates best.",
+    "language": "Uses warm, cold, melt, and den."
+   },
+   "why": "Testing which materials keep an ice cube frozen shows how a den keeps a bear warm.",
+   "desc": "Children will investigate which materials provide the best insulation for a hibernating bear. With teacher assistance, children will build small bear dens using different materials and place an ice cube inside each den. They will observe which ice cube melts the slowest and discuss how different materials help protect against temperature changes. This activity encourages scientific observation, prediction, early engineering, and problem-solving while exploring the importance of shelter during hibernation.",
+   "supplies": [
+    "Small plastic toy bears",
+    "ice cubes",
+    "small cardboard boxes",
+    "cotton fabric",
+    "felt",
+    "construction paper",
+    "aluminum foil",
+    "plastic trays"
+   ],
+   "img": "../media/activities/bears/threes_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Q is for Q-tip",
+    "dev": {
+     "emotional": "Pride in painting the letter Q.",
+     "physical": "Holding a Q-tip builds the pencil grip.",
+     "cognitive": "Recognizes uppercase Q and lowercase q.",
+     "language": "Hears \"Q is for Q-tip.\""
+    },
+    "why": "Dotting paint with Q-tips builds the finger control needed for writing.",
+    "desc": "",
+    "supplies": [
+     "White cardstock with large uppercase Q and lowercase q outlines",
+     "cotton swabs (Q-tips)",
+     "assorted washable non-toxic paints",
+     "paint trays",
+     "and art smocks"
+    ],
+    "img": "../media/activities/bears/threes_craft1.webp"
+   },
+   {
+    "name": "Bear in a Den",
+    "dev": {
+     "emotional": "Cozy feeling of a bear resting in its den.",
+     "physical": "Gluing cotton balls builds fine motor skills.",
+     "cognitive": "Learns that bears rest in dens in winter.",
+     "language": "Hears den, snow, and hibernate."
+    },
+    "why": "Building a snowy den around a sleeping bear connects art with hibernation.",
+    "desc": "",
+    "supplies": [
+     "Brown construction paper",
+     "black cardstock for the den opening",
+     "printed sleeping bear cutouts",
+     "white cotton balls for snow",
+     "brown tissue paper",
+     "non-toxic glue sticks",
+     "crayons"
+    ],
+    "img": "../media/activities/bears/threes_craft2.webp"
+   },
+   {
+    "name": "Brown Bear",
+    "dev": {
+     "emotional": "Pride in making their own brown bear.",
+     "physical": "Painting, cutting, and gluing build fine motor skills.",
+     "cognitive": "Puts bear parts together: ears, muzzle, eyes, and nose.",
+     "language": "Names bear parts."
+    },
+    "why": "Building a brown bear from painted and paper parts builds fine motor control and bear words.",
+    "desc": "",
+    "supplies": [
+     "White paper plates",
+     "brown washable non-toxic paint",
+     "paintbrushes",
+     "brown construction paper for the ears",
+     "tan construction paper for the muzzle",
+     "black cardstock for the eyes and nose",
+     "non-toxic glue sticks",
+     "child-safe scissors",
+     "and art smocks"
+    ],
+    "img": "../media/activities/bears/threes_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Feed the Bear – Math",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Joy in feeding the bear.",
+     "physical": "Picking up berries builds hand control.",
+     "cognitive": "Matches the number of berries to the card.",
+     "language": "Counts aloud and names numbers."
+    },
+    "why": "Feeding the bear the right number of pretend berries builds counting and one-to-one correspondence.",
+    "desc": "Children will select a numbered card and feed the bear the corresponding number of pretend berries, strengthening number recognition, counting, and one-to-one correspondence.",
+    "supplies": [],
+    "img": "../media/activities/bears/threes_act1.webp"
+   },
+   {
+    "name": "Bear Cave Prepositions – Literacy",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Pride in following directions.",
+     "physical": "Moves cutouts and acts out positions.",
+     "cognitive": "Understands position words.",
+     "language": "Uses inside, outside, beside, behind, and in front of."
+    },
+    "why": "Placing a bear inside, beside, or behind a cave builds position words children use every day.",
+    "desc": "Children will position bear cutouts inside, outside, beside, behind, and in front of a pretend cave, developing positional vocabulary and listening comprehension. When each child had a turn, have them act out the positions/preppositions themselves by “hibernating” underneath the table, on top of the carpet, beside a chair",
+    "supplies": [],
+    "img": "../media/activities/bears/threes_act2.webp"
+   },
+   {
+    "name": "Preparing for Hibernation – Science",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Confidence in sorting the cards.",
+     "physical": "Placing cards builds hand control.",
+     "cognitive": "Sorts behaviors into two groups.",
+     "language": "Describes preparing and hibernating."
+    },
+    "why": "Sorting bear behaviors builds classification skills and understanding of seasonal changes.",
+    "desc": "Children will sort illustrated pictures of bear behaviors into two categories: preparing for hibernation and hibernating. This activity strengthens classification skills and understanding of seasonal animal behaviors.",
+    "supplies": [],
+    "img": "../media/activities/bears/threes_act3.webp"
+   },
+   {
+    "name": "Find the Letter Q!",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Excitement in finding the hidden Q.",
+     "physical": "Moving the tile builds hand control.",
+     "cognitive": "Picks out Q among other letters.",
+     "language": "Names the letter Q."
+    },
+    "why": "Revealing hidden letters with a red tile makes letter recognition a fun search.",
+    "desc": "Children will use a transparent red magnetic tile to reveal blue letters hidden beneath red scribbles. They will search for and identify the letter Q among other letters, strengthening letter recognition, visual discrimination, and fine motor skills through interactive exploration.",
+    "supplies": [],
+    "img": "../media/activities/bears/threes_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "bears-fours",
+  "age": "Fours",
+  "ageId": "fours",
+  "theme": "Bear Hibernation",
+  "short": "Bear Hibernation",
+  "letter": "Qq",
+  "overview": "",
+  "circle": "During circle time, children will discuss why bears hibernate, how they prepare for winter, and how hibernation helps them conserve energy when food is scarce. The teacher will introduce vocabulary such as hibernation, survival, shelter, and temperature. Children will participate in an interactive sorting activity by identifying animals that hibernate and animals that remain active during winter. The teacher will encourage critical thinking by asking open-ended questions about seasonal changes and animal behaviors. Children will participate in the fingerplay “A Bear’s Winter Rest”: “Gather berries, eat them all, find a den before snowfall. Curl up tight, rest day and night, wake in spring when the sun shines bright!” Children will use hand gestures and body movements to represent each action. Book of the Week: Hibernation Station by Michelle Meadows.",
+  "letterPlan": "Q is for Question – Bear Hibernation Quiz: Children will select illustrated question cards about bear hibernation and answer simple questions, such as “Where do bears hibernate?” and “Why do bears rest during winter?” The teacher will emphasize the beginning sound of the words “question” and “quiz,” encouraging children to recognize the letter Qq while strengthening comprehension, vocabulary, and critical thinking skills.",
+  "objectives": [
+   "Scientific Inquiry: Children will investigate why bears hibernate, how they prepare for winter, and how seasonal changes influence animal behavior.",
+   "Language and Literacy: Children will demonstrate comprehension through thematic discussions, story retelling, sequencing, and letter recognition activities.",
+   "Mathematical Thinking: Children will strengthen counting, number recognition, classification, patterning, and simple problem-solving skills through bear-themed activities."
+  ],
+  "steam": {
+   "name": "Free the Frozen Bear",
+   "dev": {
+    "emotional": "Excitement in freeing the bear.",
+    "physical": "Using droppers and spoons builds fine motor skills.",
+    "cognitive": "Predicts and compares which method melts ice fastest.",
+    "language": "Uses melt, frozen, warm, and cold."
+   },
+   "why": "Testing warm water, cold water, and salt on ice builds scientific thinking about temperature and melting.",
+   "desc": "Children will investigate different methods of freeing toy bears frozen inside blocks of ice. They will make predictions and experiment with warm water, cold water, and salt to determine which method melts the ice most effectively. Children will observe and compare their results while exploring temperature and changes in states of matter. This activity promotes scientific inquiry, critical thinking, problem-solving, and fine motor development.",
+   "supplies": [
+    "Small plastic bear figurines",
+    "water",
+    "plastic containers for freezing",
+    "ice cubes",
+    "warm water",
+    "cold water",
+    "salt",
+    "droppers",
+    "plastic spoons",
+    "and shallow trays"
+   ],
+   "img": "../media/activities/bears/fours_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Q is for Quilt – Patchwork Craft",
+    "dev": {
+     "emotional": "Pride in a colorful patchwork Q.",
+     "physical": "Cutting and gluing squares build fine motor skills.",
+     "cognitive": "Fills the letter Q with a patchwork pattern.",
+     "language": "Hears \"Q is for quilt.\""
+    },
+    "why": "Filling a Q with patchwork squares helps the letter shape stick and builds cutting skills.",
+    "desc": "",
+    "supplies": [
+     "White cardstock with a large uppercase Q outline",
+     "assorted colored construction paper",
+     "patterned scrapbook paper",
+     "fabric squares",
+     "non-toxic glue sticks",
+     "child-safe scissors",
+     "and crayons"
+    ],
+    "img": "../media/activities/bears/fours_craft1.webp"
+   },
+   {
+    "name": "Three-Dimensional Hibernating Bear Den",
+    "dev": {
+     "emotional": "Pride in building a 3D den.",
+     "physical": "Painting, cutting, and gluing build fine motor skills.",
+     "cognitive": "Plans and builds a den with an opening.",
+     "language": "Uses den, leaves, snow, and hibernate."
+    },
+    "why": "Building a 3D den for a sleeping bear is early engineering that shows where bears rest in winter.",
+    "desc": "",
+    "supplies": [
+     "Small cardboard boxes",
+     "brown construction paper",
+     "brown tissue paper",
+     "printed sleeping bear cutouts",
+     "cotton balls for snow",
+     "dried leaves",
+     "craft sticks",
+     "washable brown paint",
+     "paintbrushes",
+     "non-toxic glue",
+     "and child-safe scissors"
+    ],
+    "img": "../media/activities/bears/fours_craft2.webp"
+   },
+   {
+    "name": "Fork-Painted Brown Bear",
+    "dev": {
+     "emotional": "Pride in a furry brown bear.",
+     "physical": "Pressing a fork builds hand control.",
+     "cognitive": "Creates fur texture with fork marks.",
+     "language": "Hears fur, fork, and brown bear."
+    },
+    "why": "Printing fur with a fork gives the bear texture and builds hand control.",
+    "desc": "",
+    "supplies": [
+     "White cardstock",
+     "brown and tan washable non-toxic paint",
+     "plastic forks for creating fur textures",
+     "black construction paper for facial features",
+     "brown construction paper for ears",
+     "non-toxic glue sticks",
+     "child-safe scissors",
+     "paint trays",
+     "and art smocks"
+    ],
+    "img": "../media/activities/bears/fours_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Balance the Bear",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Pride in reaching the cave.",
+     "physical": "Balancing the spoon builds coordination and body control.",
+     "cognitive": "Focuses on the path to the finish line.",
+     "language": "Hears balance, path, and cave.",
+     "social": "Takes turns with the group."
+    },
+    "why": "Carrying a counting bear on a spoon along a path builds balance and concentration.",
+    "desc": "Children will be grouped into 2 groups and one by one will carry a spoon with a counting bear on it while following a taped pathway on the floor until they reach the finish line (bear cave), strengthening balance, coordination, body control, and concentration.",
+    "supplies": [],
+    "img": "../media/activities/bears/fours_act1.webp"
+   },
+   {
+    "name": "Fill the Bear’s Den – Math",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Pride in solving the problem.",
+     "physical": "Adding and removing bears builds hand control.",
+     "cognitive": "Solves addition and subtraction within five.",
+     "language": "Uses more, fewer, and how many."
+    },
+    "why": "Adding and removing counting bears from a den makes addition and subtraction hands-on.",
+    "desc": "Children will use counting bears to solve simple addition and subtraction problems within five by adding or removing bears from a pretend den.",
+    "supplies": [],
+    "img": "../media/activities/bears/fours_act2.webp"
+   },
+   {
+    "name": "Hibernation Beginning Sounds – Literacy",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Confidence in finding the right letter.",
+     "physical": "Matching cards builds hand control.",
+     "cognitive": "Matches pictures to beginning letters.",
+     "language": "Says beginning sounds."
+    },
+    "why": "Matching hibernation pictures to beginning letters connects sounds to letters for reading.",
+    "desc": "Children will identify illustrated vocabulary cards featuring words such as bear, cave, snow, hibernation, and den, then match each picture to its corresponding beginning letter.",
+    "supplies": [],
+    "img": "../media/activities/bears/fours_act3.webp"
+   },
+   {
+    "name": "A Bear’s Hibernation Journey – Language Development",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Confidence when they tell the story.",
+     "physical": "Arranging cards builds hand control.",
+     "cognitive": "Puts events in order.",
+     "language": "Uses first, next, then, and last."
+    },
+    "why": "Putting hibernation cards in order builds sequencing and storytelling.",
+    "desc": "Children will arrange illustrated hibernation cards in chronological order and describe each stage using the words first, next, then, and last, strengthening sequencing, oral language, and comprehension skills.",
+    "supplies": [],
+    "img": "../media/activities/bears/fours_act4.webp"
+   }
+  ]
+ }
+];

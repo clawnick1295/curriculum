@@ -16,7 +16,7 @@ const THEMES = [
   {slug:"personal-hygiene", month:"More Themes", theme:"Personal Hygiene", letter:"Mm", icon:"🧼", week:13, kind:"hygiene"},
   {slug:"being-thankful", month:"More Themes", theme:"Being Thankful", letter:"Nn", icon:"🦃", week:14, kind:"thankful"},
   {slug:"seasonal-changes-winter", month:"More Themes", theme:"Seasonal Changes - Winter", letter:"Pp", icon:"❄️", week:15, kind:"winter"},
-  {slug:"bear-hibernation", month:"More Themes", theme:"Bear Hibernation", letter:"Qq", icon:"🐻", week:16, kind:"bears"}
+  {slug:"bear-hibernation", month:"More Themes", theme:"Bear Hibernation", letter:"Qq", icon:"🐻", week:16, kind:"bears", song:["../media/songs/bear-hibernation.m4a", "../media/songs/bear-hibernation.mp3"]}
 ];
 const OLD_ROOT = /^(director|tour|grows|readiness|week|parent|today|plan|pplan|fridge)(\/|$)/;
 const devHtml = s => s.dev ? `<ul class="dev">${AREAS.filter(([k]) => s.dev[k]).map(([k, l]) => `<li class="d-${k}"><b>${l}</b> <span data-ed="${s.id}|dev-${k}">${esc(s.dev[k])}</span></li>`).join("")}</ul>` : "";
@@ -208,7 +208,20 @@ function timelinePage(ageId, theme){
   setAges(AGES.map(x => `<a href="${themeHref(x.id, theme)}" class="${x.id === ageId ? "on" : ""}">${esc(x.name)}</a>`).join(""));
   $("#app").innerHTML = `<p class="crumb"><a href="#/">Home</a> › <a href="${themesHref(ageId)}">${esc(a.name)}</a> › ${esc(p.theme)}</p>
     <div class="hero homehero"><div><small>${esc(p.age)}</small><h1>${esc(p.theme)}</h1><p>${esc(p.overview)}</p></div></div>
-    <div class="tl">${stops(p).map(stop).join("")}</div>`;
+    <div class="tl">${stops(p).map(stop).join("")}</div>${songSection(theme)}`;
+}
+
+// Optional "Song of the Week" player at the bottom of a theme page; only rendered when the theme entry has a song list.
+const SONG_TYPES = {m4a:"audio/mp4", mp4:"audio/mp4", mp3:"audio/mpeg", ogg:"audio/ogg", oga:"audio/ogg", opus:"audio/ogg", webm:"audio/webm", wav:"audio/wav"};
+function songSection(theme){
+  const list = theme && theme.song ? [].concat(theme.song) : [];
+  if (!list.length) return "";
+  const sources = list.map(src => {
+    const ext = String(src).split("?")[0].split(".").pop().toLowerCase();
+    const type = SONG_TYPES[ext];
+    return `<source src="${esc(mediaUrl(src))}"${type ? ` type="${type}"` : ""}>`;
+  }).join("");
+  return `<section class="song"><div class="songin"><h2>Song of the Week</h2><audio controls preload="metadata" playsinline>${sources}</audio></div></section>`;
 }
 
 function render(){

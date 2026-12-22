@@ -4630,7 +4630,7 @@ window.BEARS=[
      "language": "Hears bear and brown."
     },
     "why": "Sponge painting a bear builds grip and bear vocabulary.",
-    "desc": "",
+    "desc": "Children dip large sponges into brown paint and dab them onto the bear outline. The teacher helps them fill in the bear and says \"bear\" and \"brown\" as they paint.",
     "supplies": [
      "White cardstock with a bear outline",
      "brown washable non-toxic paint",
@@ -4648,7 +4648,7 @@ window.BEARS=[
      "language": "Hears sleep, bear, and cave."
     },
     "why": "Gluing a sleeping bear into a cave connects art with hibernation.",
-    "desc": "",
+    "desc": "With teacher help, children glue the black paper cave onto brown paper. Then they glue the sleeping bear inside the cave.",
     "supplies": [
      "Brown construction paper",
      "large pre-cut black paper cave",
@@ -4666,7 +4666,7 @@ window.BEARS=[
      "language": "Hears snow, cave, and cold."
     },
     "why": "Finger painting snow around a cave builds finger control and winter words.",
-    "desc": "",
+    "desc": "Children put on smocks and dip their fingers into white paint. They dab and swirl snow around the bear cave on the dark blue paper.",
     "supplies": [
      "Dark blue cardstock with a printed bear cave",
      "white washable non-toxic finger paint",
@@ -4780,7 +4780,7 @@ window.BEARS=[
      "language": "Hears \"Q is for quilt.\""
     },
     "why": "Filling a Q with quilt squares helps the letter shape stick.",
-    "desc": "",
+    "desc": "Children glue paper and fabric squares inside the large letter Q to make a quilt. They add color with crayons while the teacher names the letter Q.",
     "supplies": [
      "White cardstock with a large uppercase letter Q outline",
      "large pre-cut squares of assorted colored construction paper",
@@ -4800,7 +4800,7 @@ window.BEARS=[
      "language": "Hears hibernation, cave, and sleep."
     },
     "why": "Making a paper-plate cave with a sleeping bear introduces hibernation through art.",
-    "desc": "",
+    "desc": "Children glue brown and black tissue paper squares onto a paper plate to make a cave. They color the sleeping bear brown and glue it inside.",
     "supplies": [
      "White paper plates",
      "brown and black tissue paper squares",
@@ -4820,7 +4820,7 @@ window.BEARS=[
      "language": "Names bear parts."
     },
     "why": "Building a sleeping bear face from painted and paper parts builds fine motor control and bear words.",
-    "desc": "",
+    "desc": "Children paint a paper plate brown and let it dry. With teacher help, they glue on the ears, paws, muzzle, nose, and closed eyes to make a sleeping bear.",
     "supplies": [
      "White paper plates",
      "brown washable non-toxic paint",
@@ -4940,7 +4940,7 @@ window.BEARS=[
      "language": "Hears \"Q is for Q-tip.\""
     },
     "why": "Dotting paint with Q-tips builds the finger control needed for writing.",
-    "desc": "",
+    "desc": "Children dip Q-tips into paint and dot along the uppercase Q and lowercase q outlines. The teacher reviews the letter name and sound as they work.",
     "supplies": [
      "White cardstock with large uppercase Q and lowercase q outlines",
      "cotton swabs (Q-tips)",
@@ -4959,7 +4959,7 @@ window.BEARS=[
      "language": "Hears den, snow, and hibernate."
     },
     "why": "Building a snowy den around a sleeping bear connects art with hibernation.",
-    "desc": "",
+    "desc": "Children glue the black den opening onto brown paper and place the sleeping bear inside. They add brown tissue paper around the den, cotton balls for snow, and details with crayons.",
     "supplies": [
      "Brown construction paper",
      "black cardstock for the den opening",
@@ -4980,7 +4980,7 @@ window.BEARS=[
      "language": "Names bear parts."
     },
     "why": "Building a brown bear from painted and paper parts builds fine motor control and bear words.",
-    "desc": "",
+    "desc": "Children paint a paper plate brown and let it dry. They cut out the ears, muzzle, eyes, and nose with child-safe scissors, then glue them on to make a bear face.",
     "supplies": [
      "White paper plates",
      "brown washable non-toxic paint",
@@ -5103,7 +5103,7 @@ window.BEARS=[
      "language": "Hears \"Q is for quilt.\""
     },
     "why": "Filling a Q with patchwork squares helps the letter shape stick and builds cutting skills.",
-    "desc": "",
+    "desc": "Children cut colored paper, patterned paper, and fabric into squares. They glue the pieces inside the large letter Q like a patchwork quilt, then add details with crayons.",
     "supplies": [
      "White cardstock with a large uppercase Q outline",
      "assorted colored construction paper",
@@ -5124,7 +5124,7 @@ window.BEARS=[
      "language": "Uses den, leaves, snow, and hibernate."
     },
     "why": "Building a 3D den for a sleeping bear is early engineering that shows where bears rest in winter.",
-    "desc": "",
+    "desc": "Children paint a small cardboard box brown and let it dry. They cover it with paper, tissue paper, craft sticks, and dried leaves, then place the sleeping bear inside and add cotton ball snow on top.",
     "supplies": [
      "Small cardboard boxes",
      "brown construction paper",
@@ -5149,7 +5149,7 @@ window.BEARS=[
      "language": "Hears fur, fork, and brown bear."
     },
     "why": "Printing fur with a fork gives the bear texture and builds hand control.",
-    "desc": "",
+    "desc": "Children dip a plastic fork into brown and tan paint and press it onto white cardstock to make a furry bear. When it dries, they cut out and glue on the ears and facial features.",
     "supplies": [
      "White cardstock",
      "brown and tan washable non-toxic paint",

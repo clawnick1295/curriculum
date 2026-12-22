@@ -5284,3 +5284,847 @@ window.BEARS=[
   ]
  }
 ];
+window.WINTER_HOLIDAYS = [
+ {
+  "id": "winter-holidays-ones",
+  "age": "1 Year Olds",
+  "ageId": "ones",
+  "theme": "Winter Holidays",
+  "short": "Holiday lights, sensory play, and festive crafts",
+  "letter": "Rr",
+  "overview": "Children explore winter holidays—Christmas, Hanukkah, and Kwanzaa—through sensory bins, simple vocabulary, movement, and hands-on holiday crafts.",
+  "circle": "During circle time, children will be introduced to winter holidays through pictures of Christmas trees, menorahs, kinaras, colorful lights, and families celebrating together. The teacher will introduce simple vocabulary such as light, star, gift, and bell while encouraging children to repeat words, point to pictures, and imitate sounds. Children will explore holiday movements by pretending to ring bells, clap their hands, and reach for stars. The teacher will introduce the fingerplay “Twinkling Holiday Lights”: “Twinkle, twinkle, little light, shining brightly in the night. Clap your hands, one, two, three, happy holidays to you and me,” encouraging children to follow along with simple hand movements and gestures. Book of the Week: Happy Holidays! by Roger Priddy (board book).",
+  "letterPlan": "",
+  "objectives": [
+   "Language and Literacy: Develop receptive and expressive language through holiday vocabulary, songs, fingerplays, and picture books.",
+   "Social and Emotional Development: Build awareness of different holiday traditions through shared experiences and positive interactions with others.",
+   "Physical Development: Strengthen fine and gross motor skills through holiday-themed sensory exploration, simple gestures, and movement activities."
+  ],
+  "steam": {
+   "name": "Winter Holiday Sensory Bin",
+   "dev": {
+    "emotional": "Curiosity and calm engagement during sensory discovery.",
+    "physical": "Scooping, grasping, and transferring strengthen hand-eye coordination.",
+    "cognitive": "Explores colors, textures, shapes, sizes, and early problem-solving.",
+    "language": "Practices simple descriptive words like soft, smooth, big, small, and full."
+   },
+   "why": "Scooping and exploring holiday textures builds early scientific curiosity, sensory processing, and descriptive vocabulary.",
+   "desc": "Children will explore a winter holiday sensory bin filled with materials of different colors, textures, shapes, and sizes. With teacher guidance, children will practice scooping, transferring, grasping, and filling containers while discovering the properties of different objects. The teacher will introduce simple vocabulary such as soft, smooth, big, small, and full. This activity encourages early scientific exploration, sensory development, hand-eye coordination, and problem-solving skills through hands-on discovery and close adult supervision.",
+   "supplies": [
+    "Large shallow sensory bin",
+    "Soft white fabric",
+    "Large felt stars",
+    "Oversized shatterproof ornaments without detachable pieces",
+    "Large fabric gift boxes",
+    "Silicone scoops",
+    "Plastic cups"
+   ],
+   "img": "../media/activities/winter-holidays/ones_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Tin Foil Ornaments",
+    "dev": {
+     "emotional": "Pride in creating shiny holiday artwork.",
+     "physical": "Gripping large paintbrushes and sponge brushes builds fine motor control.",
+     "cognitive": "Explores color mixing and how paint behaves on shiny foil.",
+     "language": "Names holiday colors and shapes like circle, star, and bell."
+    },
+    "why": "Painting on textured foil invites sensory discovery while building early brush control and shape recognition.",
+    "desc": "Children will paint foil-wrapped cardboard ornament shapes (circles, stars, and bells) using large-handled paintbrushes, sponge brushes, and washable holiday tempera paint.",
+    "supplies": [
+     "Precut thick cardboard ornament shapes (circles, stars, and bells)",
+     "Aluminum foil for wrapping the cardboard",
+     "Non-toxic washable tempera paint in assorted holiday colors",
+     "Large-handled paintbrushes",
+     "Large sponge brushes",
+     "Paint trays",
+     "Child-safe non-toxic glue"
+    ],
+    "img": "../media/activities/winter-holidays/ones_craft1.webp"
+   },
+   {
+    "name": "Painting Santa’s Beard",
+    "dev": {
+     "emotional": "Joy and confidence in making a recognizable holiday picture.",
+     "physical": "Dabbing and brushing white paint strengthens wrist and hand muscles.",
+     "cognitive": "Notices cause and effect as paint fills the blank beard area.",
+     "language": "Practices simple words like white, beard, paint, and Santa."
+    },
+    "why": "Filling a large target space with paint builds hand-eye coordination and early creative expression.",
+    "desc": "Children will use large-handled paintbrushes and oversized sponge brushes to dab and brush washable white tempera paint across the blank beard on a printed Santa face template mounted on cardstock.",
+    "supplies": [
+     "Printed Santa face templates with a large, blank beard",
+     "Red or light blue cardstock",
+     "Non-toxic washable white tempera paint",
+     "Large-handled paintbrushes",
+     "Oversized sponge brushes",
+     "Shallow paint trays"
+    ],
+    "img": "../media/activities/winter-holidays/ones_craft2.webp"
+   },
+   {
+    "name": "Paper Plate Menorah",
+    "dev": {
+     "emotional": "Builds awareness of Hanukkah traditions through shared art.",
+     "physical": "Painting and pressing precut candles and flames strengthens pincer grasp.",
+     "cognitive": "Explores placing nine candles along the menorah with one taller shamash in the center.",
+     "language": "Introduces words like menorah, candle, light, and blue."
+    },
+    "why": "Assembling a simple nine-candle menorah introduces Hanukkah traditions while practicing grasping, placing, and painting.",
+    "desc": "Children will paint a halved white paper plate with blue and silver washable paint, then glue nine precut cardstock candles (including one taller center shamash) and yellow and orange paper flames along the top edge.",
+    "supplies": [
+     "White paper plates cut in half",
+     "Non-toxic washable blue and silver tempera paint",
+     "Large-handled paintbrushes",
+     "Sponge brushes",
+     "Nine precut cardstock candles per child (including one taller candle for the shamash)",
+     "Precut yellow and orange cardstock flames",
+     "Child-safe non-toxic glue"
+    ],
+    "img": "../media/activities/winter-holidays/ones_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Holiday Gift Delivery – Gross Motor and Problem-Solving",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Excitement and pride when completing a delivery.",
+     "physical": "Carrying, crawling, walking, bending, and lifting build gross motor strength.",
+     "cognitive": "Practices early spatial problem-solving while moving gifts to a basket.",
+     "language": "Hears and practices positional words such as in, out, and beside."
+    },
+    "why": "Carrying lightweight boxes across the room builds balance, coordination, and early spatial vocabulary.",
+    "desc": "Children will carry lightweight gift boxes from one designated area to another, practicing crawling, walking, bending, and lifting according to their developmental abilities. The teacher will introduce positional vocabulary such as in, out, and beside as children place the gifts into a large basket.",
+    "supplies": [
+     "Lightweight wrapped gift boxes",
+     "Large basket"
+    ],
+    "img": "../media/activities/winter-holidays/ones_act1.webp"
+   },
+   {
+    "name": "Marshmallow Igloo",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Patience and curiosity while building a structure.",
+     "physical": "Picking up and pressing marshmallows strengthens fine motor control.",
+     "cognitive": "Explores early engineering, stacking, balance, and spatial awareness.",
+     "language": "Practices words like stack, sticky, top, and igloo."
+    },
+    "why": "Stacking soft materials with a sticky adhesive introduces early engineering and hand-eye coordination.",
+    "desc": "Children will explore early engineering concepts by constructing an igloo using marshmallows and frosting as an adhesive. Through stacking, arranging, and connecting materials, children will strengthen fine motor skills, hand-eye coordination, spatial awareness, and problem-solving abilities.",
+    "supplies": [
+     "Marshmallows",
+     "White frosting (for adhesive)",
+     "Paper plates or craft trays",
+     "Plastic spoons or craft sticks"
+    ],
+    "img": "../media/activities/winter-holidays/ones_act2.webp"
+   },
+   {
+    "name": "Holiday Gift Stacking – Fine Motor and Early Math",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Persistence when a tower wobbles and joy when stacking again.",
+     "physical": "Grasping and balancing boxes builds hand-eye coordination.",
+     "cognitive": "Explores size comparison, balance, and early counting.",
+     "language": "Hears and repeats words like big, small, up, and down."
+    },
+    "why": "Stacking boxes of different sizes builds balance, spatial reasoning, and early math concepts.",
+    "desc": "Children will stack lightweight gift boxes of different sizes, practicing grasping, balancing, and hand-eye coordination. The teacher will introduce the concepts of big, small, up, and down while modeling simple counting.",
+    "supplies": [
+     "Lightweight gift boxes in assorted sizes"
+    ],
+    "img": "../media/activities/winter-holidays/ones_act3.webp"
+   },
+   {
+    "name": "Melted Snowman",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Creative expression and curiosity about winter changes.",
+     "physical": "Painting, gluing, and arranging paper and ribbon build fine motor skills.",
+     "cognitive": "Explores seasonal changes and how warmer temperatures melt snow.",
+     "language": "Practices winter words like snow, melt, cold, and warm."
+    },
+    "why": "Creating a melted snowman connects hands-on art with early science ideas about temperature and change.",
+    "desc": "Children will use paint, glue, paper, and ribbon to create a melted snowman, exploring the concept of seasonal changes and the effects of warmer temperatures on snow. Through painting, arranging, and assembling materials, children will strengthen fine motor skills, hand-eye coordination, creativity, and early scientific understanding.",
+    "supplies": [
+     "White washable paint",
+     "Child-safe glue",
+     "Construction paper (background and snowman cutouts)",
+     "Ribbon",
+     "Paintbrushes"
+    ],
+    "img": "../media/activities/winter-holidays/ones_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "winter-holidays-twos",
+  "age": "2 Year Olds",
+  "ageId": "twos",
+  "theme": "Winter Holidays",
+  "short": "Holiday symbols, color & shape matching, and festive crafts",
+  "letter": "Rr",
+  "overview": "Children explore Christmas, Hanukkah, and Kwanzaa through holiday symbols, sensory hooking, color and shape matching, wrapping play, and crafts.",
+  "circle": "Children will explore different winter holidays, including Christmas, Kwanzaa, and Hanukkah, through pictures, songs, and interactive activities. Children will identify holiday symbols, including Christmas trees, dreidels, menorahs, and kinaras, while practicing naming colors and counting candles. Children will participate in holiday themed movement activities such as decorating a Christmas tree, wrapping presents, and spinning like a dreidel. The teacher will encourage children to discuss how families celebrate in different ways, promoting language development, cultural awareness, and social interaction. Book of the Week: Happy Holidays! by D.J. Steinberg.",
+  "letterPlan": "",
+  "objectives": [
+   "Science Standard: Children will explore winter holiday-themed materials using their senses and develop curiosity through hands-on experiences.",
+   "Physical Development Standard: Children will strengthen fine motor skills by grasping, picking up, and manipulating holiday-themed objects.",
+   "Language and Literacy Standard: Children will develop language skills by identifying, naming, and describing familiar winter holiday objects and decorations."
+  ],
+  "steam": {
+   "name": "Candy Cane Hook and Collect",
+   "dev": {
+    "emotional": "Focus and satisfaction when hooking and lifting each candy cane.",
+    "physical": "Hooking, lifting, and transferring build wrist control and hand-eye coordination.",
+    "cognitive": "Encourages trial-and-error problem-solving and spatial judgment.",
+    "language": "Practices action and holiday words like hook, lift, red, white, and candy cane."
+   },
+   "why": "Using a curved hook to lift and transfer objects strengthens fine motor precision and early tool-use problem-solving.",
+   "desc": "Children will explore a festive sensory bin by using candy cane hooks to pick up, lift, and collect other candy canes. This hands-on STEAM activity encourages children to practice fine motor skills, strengthen hand-eye coordination, and develop problem-solving skills as they experiment with hooking, lifting, and transferring objects.",
+   "supplies": [
+    "Large plastic candy canes",
+    "Candy cane-shaped hooks",
+    "Sensory bin",
+    "Small baskets or containers"
+   ],
+   "img": "../media/activities/winter-holidays/twos_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Hanukkah Craft",
+    "dev": {
+     "emotional": "Builds pride and cultural appreciation through Hanukkah art.",
+     "physical": "Painting and drawing with brushes and markers strengthen hand control.",
+     "cognitive": "Connects blue, yellow, and orange colors to Hanukkah lights and symbols.",
+     "language": "Practices words like Hanukkah, light, candle, blue, and yellow."
+    },
+    "why": "Painting festive Hanukkah colors and light details develops brush control while introducing holiday traditions.",
+    "desc": "Children will paint Hanukkah designs on white or light blue cardstock using blue, yellow, and orange washable paint and brushes, then add details with markers.",
+    "supplies": [
+     "White or light blue cardstock",
+     "Blue washable paint",
+     "Yellow and orange washable paint",
+     "Paintbrushes",
+     "Paper plates for paint",
+     "Markers"
+    ],
+    "img": "../media/activities/winter-holidays/twos_craft1.webp"
+   },
+   {
+    "name": "Decorate a Christmas Ornament",
+    "dev": {
+     "emotional": "Joy in making a colorful decoration to display.",
+     "physical": "Painting inside an ornament outline and attaching a topper build fine motor precision.",
+     "cognitive": "Practices choosing and naming colors while decorating.",
+     "language": "Names red, yellow, blue, green, pink, gold, and ornament."
+    },
+    "why": "Painting clear ornament shapes lets toddlers experiment with color and transparency while strengthening hand-eye coordination.",
+    "desc": "Children will paint clear plastic ornament cutouts in assorted bright washable colors, then glue a gold cardstock topper and attach ribbon or string for hanging.",
+    "supplies": [
+     "Clear plastic ornament cutouts",
+     "Assorted colors of washable paint (red, yellow, blue, green, and pink)",
+     "Gold cardstock for ornament toppers",
+     "Paintbrushes",
+     "Glue",
+     "Ribbon or string for hanging"
+    ],
+    "img": "../media/activities/winter-holidays/twos_craft2.webp"
+   },
+   {
+    "name": "Popsicle Stick Kwanzaa Kinara",
+    "dev": {
+     "emotional": "Encourages respect and curiosity for Kwanzaa traditions.",
+     "physical": "Painting sticks and gluing flames and pom-poms strengthen finger dexterity.",
+     "cognitive": "Practices color grouping with three red, one black, and three green candles.",
+     "language": "Introduces vocabulary such as kinara, Kwanzaa, candle, red, black, and green."
+    },
+    "why": "Building a seven-candle kinara introduces Kwanzaa colors and counting while practicing painting and gluing.",
+    "desc": "Children will paint jumbo wooden craft sticks brown for the base and red, black, and green for the seven kinara candles, then glue yellow paper flames and colorful pom-poms to complete their Kwanzaa kinara.",
+    "supplies": [
+     "Jumbo wooden craft sticks",
+     "Red, green, black, and brown washable paint",
+     "Yellow construction paper for candle flames",
+     "Red, green, and black pom-poms",
+     "Non-toxic craft glue",
+     "Paintbrushes"
+    ],
+    "img": "../media/activities/winter-holidays/twos_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Pom Pom Christmas Lights",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Confidence when each color finds its matching light.",
+     "physical": "Picking up small pom-poms builds pincer grasp and hand-eye coordination.",
+     "cognitive": "Strengthens color recognition and one-to-one matching.",
+     "language": "Encourages naming each color aloud while completing the light string."
+    },
+    "why": "Matching colorful pom-poms to lights strengthens color identification, visual discrimination, and pincer grasp.",
+    "desc": "Children will receive activity cards featuring strings of Christmas lights in various colors. They will select colorful pom-poms from a container and place each pom-pom directly onto a Christmas light of the matching color. The teacher will encourage children to identify and name each color as they complete their string of lights.",
+    "supplies": [
+     "Christmas light string color-matching activity cards",
+     "Assorted colorful pom-poms",
+     "Small container or bowl"
+    ],
+    "img": "../media/activities/winter-holidays/twos_act1.webp"
+   },
+   {
+    "name": "Christmas Bow Shape Match",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Pride in matching shapes to decorate each present.",
+     "physical": "Picking up and placing bow cutouts strengthens finger control.",
+     "cognitive": "Builds early geometry and shape-matching skills.",
+     "language": "Encourages naming circles, squares, triangles, and stars."
+    },
+    "why": "Matching shape bows to shape-labeled presents builds foundational geometry skills and shape vocabulary.",
+    "desc": "Children will receive laminated activity cards featuring Christmas presents labeled with different shapes. They will select Christmas bow cutouts displaying corresponding shapes and place each bow on top of the matching present. The teacher will encourage children to identify and name each shape as they decorate the presents.",
+    "supplies": [
+     "Laminated Christmas present shape activity cards",
+     "Matching shape Christmas bow cutouts"
+    ],
+    "img": "../media/activities/winter-holidays/twos_act2.webp"
+   },
+   {
+    "name": "Snowball Toss",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Builds perseverance and joy in trying again.",
+     "physical": "Tossing and retrieving soft balls strengthen arm muscles, balance, and coordination.",
+     "cognitive": "Practices aiming, distance judgment, and following a turn-taking boundary.",
+     "language": "Practices action words like throw, toss, basket, and try again."
+    },
+    "why": "Aiming soft snowballs into a basket develops gross motor coordination, balance, and spatial control.",
+    "desc": "Children will stand behind a designated line and toss large, soft white balls resembling snowballs into a basket. The teacher will demonstrate how to throw the snowballs and encourage children to retrieve them and try again. Children will practice balance, coordination, arm strength, and hand-eye coordination while participating in a winter-themed movement activity.",
+    "supplies": [
+     "Large soft white balls (snowballs)",
+     "Basket",
+     "Floor tape or line marker"
+    ],
+    "img": "../media/activities/winter-holidays/twos_act3.webp"
+   },
+   {
+    "name": "Gift Wrapping",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Creativity and pride in wrapping pretend presents.",
+     "physical": "Folding paper and pressing tape build fine motor and bilateral coordination.",
+     "cognitive": "Encourages spatial problem-solving to cover all sides of a block.",
+     "language": "Practices words like fold, tape, wrap, present, and cover."
+    },
+    "why": "Wrapping blocks uses both hands together to fold, hold, and tape—great practice for everyday self-help coordination.",
+    "desc": "Children will use wrapping paper and tape to wrap wooden blocks, pretending they are holiday presents. The teacher will demonstrate how to fold the wrapping paper around the blocks and secure it with pieces of tape. Children will explore different ways to cover the blocks while practicing folding, pressing, and sticking. This hands-on activity encourages fine motor development, bilateral coordination, creativity, and problem-solving skills.",
+    "supplies": [
+     "Wooden blocks",
+     "Holiday wrapping paper sheets",
+     "Tape"
+    ],
+    "img": "../media/activities/winter-holidays/twos_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "winter-holidays-threes",
+  "age": "3 Year Olds",
+  "ageId": "threes",
+  "theme": "Winter Holidays",
+  "short": "Letter Rr, holiday traditions, cup trees, and counting snowballs",
+  "letter": "Rr",
+  "overview": "Children explore Christmas, Hanukkah, and Kwanzaa traditions, hunt for Letter Rr, engineer cup trees, and build early literacy and counting skills.",
+  "circle": "During circle time, children will explore different winter holidays, including Christmas, Hanukkah, and Kwanzaa, through illustrated pictures of traditional symbols, decorations, and family celebrations. The teacher will introduce vocabulary such as tradition, celebration, menorah, kinara, and ornament, encouraging children to identify familiar objects and share their own family traditions. Children will participate in an interactive holiday symbol-matching activity, identifying and sorting pictures according to the holiday they represent. The teacher will introduce the fingerplay “Five Little Holiday Lights”: “Five little holiday lights shining bright, one goes out, and four light up the night,” continuing until all five lights are counted down. Children will use their fingers to represent each light. Book of the Week: Our Favorite Day of the Year by A. E. Ali.",
+  "letterPlan": "Rr – Reindeer Letter Hunt: The teacher will write uppercase and lowercase letters on sheets of paper and place them around the classroom. Children will pretend to be reindeer, moving around the room in search of the letters R and r. Each time a child discovers the correct letter, they will practice making the /r/ sound and naming a word that begins with R, such as reindeer, ribbon, or red. This activity strengthens letter recognition, phonemic awareness, vocabulary, and gross motor development.",
+  "objectives": [
+   "Language and Literacy: Expand vocabulary and expressive language through discussions, stories, songs, and activities related to winter holidays.",
+   "Mathematical Thinking: Develop counting, sorting, pattern recognition, and size comparison skills through hands-on holiday-themed activities.",
+   "Social Studies: Recognize and appreciate diverse cultural traditions, holiday symbols, and ways families celebrate winter holidays."
+  ],
+  "steam": {
+   "name": "Christmas Tree Stacking Cups",
+   "dev": {
+    "emotional": "Resilience and problem-solving when a cup tower tumbles.",
+    "physical": "Balancing cups strengthens hand-eye coordination and steady hands.",
+    "cognitive": "Explores size ordering, counting, balance, and structural stability.",
+    "language": "Uses comparison words like largest, smallest, tall, base, and top."
+   },
+   "why": "Stacking cups from largest to smallest combines early engineering, size comparison, and counting in hands-on play.",
+   "desc": "Children will explore early engineering and mathematical concepts by constructing Christmas trees using green plastic cups, arranging them from the largest at the base to the smallest at the top. Children will experiment with different stacking techniques to discover how size, balance, and placement contribute to structural stability. The teacher will encourage children to count the cups, compare sizes, and problem-solve when their structures fall. This activity promotes fine motor development, hand-eye coordination, spatial awareness, critical thinking, and early engineering skills through hands-on exploration.",
+   "supplies": [
+    "Green plastic cups in assorted sizes",
+    "Yellow cardstock star cutouts",
+    "Flat building surfaces",
+    "Illustrated Christmas tree for visual reference"
+   ],
+   "img": "../media/activities/winter-holidays/threes_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Christmas Tree Name Recognition",
+    "dev": {
+     "emotional": "Pride in recognizing and building their own name.",
+     "physical": "Gluing strips and stickers strengthens fine motor precision.",
+     "cognitive": "Practices letter order, name recognition, and size ordering from widest to narrowest.",
+     "language": "Identifies and names each letter in their own name."
+    },
+    "why": "Arranging lettered strips into a tree connects size ordering with recognizing the letters of a child's own name.",
+    "desc": "Children will arrange green paper strips labeled with the letters of their name from longest at the bottom to shortest at the top on cardstock, then glue on a brown trunk, yellow star, and festive stickers.",
+    "supplies": [
+     "Green construction paper cut into triangular strips of varying lengths (one strip for each letter of the child’s name)",
+     "Brown cardstock rectangles for tree trunks",
+     "Yellow cardstock star cutouts",
+     "White or red cardstock for the background",
+     "Black markers for writing individual letters",
+     "Child-safe glue sticks",
+     "Assorted holiday stickers",
+     "Washable crayons",
+     "Child-safe scissors"
+    ],
+    "img": "../media/activities/winter-holidays/threes_craft1.webp"
+   },
+   {
+    "name": "Fingerpaint Candy Cane",
+    "dev": {
+     "emotional": "Sensory joy and creative pride in fingerpainting.",
+     "physical": "Fingerpainting builds finger isolation and fine motor control.",
+     "cognitive": "Explores alternating red and white AB stripe patterns.",
+     "language": "Names red, white, stripe, pattern, and candy cane."
+    },
+    "why": "Dabbing alternating red and white fingerprints introduces simple AB patterning while strengthening finger control.",
+    "desc": "Children will dip their fingers into red and white washable tempera paint to create alternating stripes along a printed candy cane outline on green cardstock.",
+    "supplies": [
+     "Printed candy cane outline templates on green cardstock",
+     "Non-toxic washable red and white tempera paint",
+     "Shallow paint trays",
+     "Art smocks"
+    ],
+    "img": "../media/activities/winter-holidays/threes_craft2.webp"
+   },
+   {
+    "name": "R is for Reindeer",
+    "dev": {
+     "emotional": "Excitement turning a letter into a playful holiday character.",
+     "physical": "Painting and gluing antlers, ears, eyes, and nose strengthen fine motor control.",
+     "cognitive": "Connects uppercase letter R with the /r/ sound in reindeer.",
+     "language": "Practices saying R, /r/, and reindeer."
+    },
+    "why": "Transforming uppercase R into a reindeer creates a memorable visual anchor for letter recognition and phonics.",
+    "desc": "Children will color or paint a large uppercase letter R brown, then glue on dark brown antlers, ears, googly eyes, and a red paper circle nose to turn the letter into a reindeer.",
+    "supplies": [
+     "Large uppercase letter R templates printed on cardstock",
+     "Brown construction paper or brown washable tempera paint",
+     "Dark brown cardstock antler cutouts",
+     "Brown ear cutouts",
+     "Googly eyes",
+     "Red paper circles for noses",
+     "Glue"
+    ],
+    "img": "../media/activities/winter-holidays/threes_craft3.webp"
+   },
+   {
+    "name": "Paper Plate Menorah",
+    "dev": {
+     "emotional": "Appreciation for Hanukkah symbols and traditions.",
+     "physical": "Painting, sticking stars, and gluing candles build fine motor control.",
+     "cognitive": "Practices counting nine candles with one taller center shamash.",
+     "language": "Uses words like menorah, shamash, candle, flame, and Hanukkah."
+    },
+    "why": "Counting and arranging nine candles on a paper plate menorah blends cultural learning with one-to-one counting.",
+    "desc": "Children will paint a halved white paper plate blue and silver, mount it on a blue base, decorate with silver star stickers, and glue nine cardstock candles (with a taller center shamash) topped with yellow and orange paper flames.",
+    "supplies": [
+     "White paper plates cut in half",
+     "Non-toxic washable blue and silver tempera paint",
+     "Paintbrushes",
+     "Sponge brushes",
+     "Nine cardstock candle cutouts per child (including one taller candle for the shamash)",
+     "Yellow and orange construction paper for flames",
+     "Blue cardstock for the menorah base",
+     "Child-safe scissors",
+     "Glue sticks",
+     "Silver star stickers",
+     "Shallow paint trays",
+     "Art smocks"
+    ],
+    "img": "../media/activities/winter-holidays/threes_craft4.webp"
+   },
+   {
+    "name": "Gingerbread Man",
+    "dev": {
+     "emotional": "Creative self-expression designing a unique holiday character.",
+     "physical": "Using glue, crayons, pom-poms, and ribbon strengthens finger coordination.",
+     "cognitive": "Plans placement of facial features, icing lines, and buttons.",
+     "language": "Describes colors, shapes, and details added to the gingerbread man."
+    },
+    "why": "Decorating a gingerbread man lets preschoolers practice planning, symmetry, and fine motor precision.",
+    "desc": "Children will decorate a brown cardstock gingerbread man template with white paint or crayon icing details, paper cutouts, colorful pom-poms, markers, and red and green ribbon.",
+    "supplies": [
+     "Large gingerbread man templates printed on brown cardstock",
+     "White washable tempera paint or white crayons for icing details",
+     "Assorted construction paper cutouts for buttons and facial features",
+     "Colorful pom-poms",
+     "Red and green ribbon",
+     "Washable markers",
+     "Child-safe scissors",
+     "Non-toxic liquid glue",
+     "Glue sticks",
+     "Art smocks"
+    ],
+    "img": "../media/activities/winter-holidays/threes_craft5.webp"
+   },
+   {
+    "name": "Pinecone Christmas Trees",
+    "dev": {
+     "emotional": "Pride turning a natural pinecone into a festive miniature tree.",
+     "physical": "Painting textured scales and gluing tiny pom-poms and sequins build pincer control.",
+     "cognitive": "Explores natural textures while designing a 3D holiday ornament.",
+     "language": "Describes textures and decorations like bumpy, green, snowy, star, and sequin."
+    },
+    "why": "Painting and decorating 3D pinecones develops careful finger control and creative use of natural materials.",
+    "desc": "Children will paint a clean pinecone green with snowy white dabs, glue it onto a wooden disc or cardboard base, and decorate it with mini pom-poms, sequins, and a yellow star on top.",
+    "supplies": [
+     "Large, clean pinecones",
+     "Non-toxic washable green tempera paint",
+     "Paintbrushes",
+     "Miniature colorful pom-poms",
+     "Yellow foam or cardstock star cutouts",
+     "Assorted sequins",
+     "White paint for a snowy effect",
+     "Small wooden discs or cardboard circles for the tree bases",
+     "Non-toxic liquid glue",
+     "Shallow paint trays",
+     "Art smocks"
+    ],
+    "img": "../media/activities/winter-holidays/threes_craft6.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Letter R Tracing",
+    "group": "Large group",
+    "dev": {
+     "emotional": "Confidence when successfully forming uppercase and lowercase Rr.",
+     "physical": "Controlling a crayon or marker along dotted lines builds pre-writing grip.",
+     "cognitive": "Reinforces visual recognition of uppercase R and lowercase r.",
+     "language": "Connects letter shapes with the /r/ sound."
+    },
+    "why": "Guided tracing builds muscle memory for letter strokes and strengthens letter-sound awareness.",
+    "desc": "Children will practice tracing uppercase and lowercase letters Rr using printed letter templates. The teacher will model proper letter formation and encourage children to identify the letter and produce its corresponding sound.",
+    "supplies": [
+     "Printed uppercase and lowercase Rr tracing templates",
+     "Crayons or washable markers"
+    ],
+    "img": "../media/activities/winter-holidays/threes_act1.webp"
+   },
+   {
+    "name": "Mini Rainbow Road",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Collaboration and pride when building a colorful road.",
+     "physical": "Snapping and aligning magnetic tiles builds hand strength and dexterity.",
+     "cognitive": "Practices color sorting, shape recognition, patterning, and spatial building.",
+     "language": "Names colors, shapes, and building ideas like curved, straight, and next."
+    },
+    "why": "Sorting and connecting magnetic tiles by color builds early patterning, geometry, and engineering thinking.",
+    "desc": "Children will construct a rainbow-colored road using magnetic tiles, sorting and arranging the tiles according to color. Through hands-on exploration, children will experiment with patterns, shapes, and different building arrangements.",
+    "supplies": [
+     "Assorted colorful magnetic tiles"
+    ],
+    "img": "../media/activities/winter-holidays/threes_act2.webp"
+   },
+   {
+    "name": "Letter R Rice Tracing",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Low-pressure confidence since letters can be gently shaken and tried again.",
+     "physical": "Tracing with an index finger builds finger strength and stroke control.",
+     "cognitive": "Links tactile sensory feedback to uppercase R and lowercase r shapes.",
+     "language": "Identifies Rr and practices producing the /r/ sound."
+    },
+    "why": "Tactile rice tracing lets children feel letter strokes before mastering pencil grip, reinforcing phonics through touch.",
+    "desc": "Children will practice forming uppercase and lowercase letters Rr by tracing them with their fingers in a rice-filled sensory tray. The teacher will model proper letter formation while reinforcing letter recognition and the corresponding /r/ sound.",
+    "supplies": [
+     "Shallow sensory trays",
+     "Dry rice",
+     "Uppercase and lowercase Rr model flashcards"
+    ],
+    "img": "../media/activities/winter-holidays/threes_act3.webp"
+   },
+   {
+    "name": "Snowball Counting",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Pride when counting aloud accurately to match each numeral.",
+     "physical": "Picking up fluffy cotton balls strengthens pincer grasp.",
+     "cognitive": "Builds numeral recognition and one-to-one correspondence.",
+     "language": "Practices counting aloud clearly with each cotton ball placed."
+    },
+    "why": "Placing cotton balls onto numbered mittens connects written numerals to exact quantities through hands-on counting.",
+    "desc": "Children will use cotton balls to represent snowballs and place the corresponding number onto numbered, laminated mitten cutouts. Children will count each cotton ball aloud as they place it on the mitten.",
+    "supplies": [
+     "Numbered laminated mitten cutouts",
+     "White cotton balls",
+     "Small bowl or basket"
+    ],
+    "img": "../media/activities/winter-holidays/threes_act4.webp"
+   }
+  ]
+ },
+ {
+  "id": "winter-holidays-fours",
+  "age": "4 Year Olds",
+  "ageId": "fours",
+  "theme": "Winter Holidays",
+  "short": "Letter Rr phonics, holiday traditions, patterns, and early math",
+  "letter": "Rr",
+  "overview": "Children explore winter holiday traditions, practice Letter Rr sounds, syllables, and rhymes, engineer graham cracker creations, and solve holiday math challenges.",
+  "circle": "For circle time, we will focus on the theme Winter Holidays. Our Book of the Week will be The Little Drummer Boy by Ezra Jack Keats. The children will be encouraged to share what they know about winter holidays and holiday traditions. We will look at pictures of Christmas trees, menorahs, dreidels, holiday lights, presents, and other holiday decorations while discussing how families celebrate different holidays. For our finger play, we will recite “Five Little Snowmen,” using our fingers to represent the snowmen as we count down from five to one. We will also sing winter holiday songs such as “Jingle Bells” and “We Wish You a Merry Christmas.” Book of the Week: The Little Drummer Boy by Ezra Jack Keats.",
+  "letterPlan": "1. R is for Recognition: Children search the room for objects that begin with the /r/ sound. When they find one, they say the word and repeat the letter R. 2. Rainbow R: Children use their fingers to trace an imaginary uppercase and lowercase R in the air while saying, “R says /r/!” 3. R Sound Movement: Children listen for words that begin with R. When they hear an R word, they jump, wiggle, or clap. 4. Find the Letter R: Children look around the room for the letter R displayed in different places. When they find it, they point to it and say, “R!” 5. R Is for...: Children take turns naming something that begins with the letter R, such as rabbit, rainbow, or rain.",
+  "objectives": [
+   "Social-Emotional Development: Encourage sharing, kindness, and celebrating traditions.",
+   "Language and Literacy: Introduce winter holiday vocabulary, stories, and songs.",
+   "Creative Arts: Explore holiday crafts, decorations, music, and sensory activities."
+  ],
+  "steam": {
+   "name": "Holiday Graham Cracker Creations",
+   "dev": {
+    "emotional": "Creative pride and cultural curiosity discussing family traditions.",
+    "physical": "Spreading icing and placing small decorations refine fine motor control.",
+    "cognitive": "Explores adhesion, symmetry, patterns, shapes, and design planning.",
+    "language": "Shares ideas about holiday foods, decorations, and family customs."
+   },
+   "why": "Designing graham cracker creations with icing as an adhesive blends early engineering, symmetry, and cultural sharing.",
+   "desc": "Children will explore creativity, early engineering, and mathematical concepts by decorating graham crackers using icing and assorted candies. Children will experiment with icing as an adhesive while arranging decorations to create patterns, shapes, and symmetrical designs. Throughout the activity, the teacher will facilitate discussions about how families celebrate different December holidays, including traditional foods, decorations, and customs. This hands-on experience promotes fine motor development, spatial awareness, pattern recognition, problem-solving, creative expression, and cultural awareness.",
+   "supplies": [
+    "Graham crackers",
+    "Frosting or icing",
+    "Assorted age-appropriate candies",
+    "Colorful sprinkles",
+    "Plastic spreading utensils",
+    "Paper plates",
+    "Pictures of traditional winter holiday decorations and treats"
+   ],
+   "img": "../media/activities/winter-holidays/fours_steam.webp"
+  },
+  "crafts": [
+   {
+    "name": "Rr is for Reindeer",
+    "dev": {
+     "emotional": "Pride turning a letter craft into a festive reindeer.",
+     "physical": "Coloring, cutting, and gluing build scissor and fine motor control.",
+     "cognitive": "Connects uppercase R with the /r/ beginning sound.",
+     "language": "Names letter R, /r/ sound, and reindeer features."
+    },
+    "why": "Building a reindeer out of uppercase R reinforces phonics while practicing careful cutting and gluing.",
+    "desc": "Children will color a large uppercase R template brown, cut and glue brown construction paper antlers and ears, and add googly eyes and a red pom-pom nose to create a letter R reindeer.",
+    "supplies": [
+     "Uppercase R template",
+     "Brown construction paper",
+     "Antler and ear cutouts",
+     "Red pom-poms",
+     "Googly eyes",
+     "Crayons",
+     "Scissors",
+     "Glue"
+    ],
+    "img": "../media/activities/winter-holidays/fours_craft1.webp"
+   },
+   {
+    "name": "Paper Plate Menorah",
+    "dev": {
+     "emotional": "Respect and curiosity about Hanukkah traditions.",
+     "physical": "Painting, gluing wooden craft sticks, and placing star stickers refine hand control.",
+     "cognitive": "Counts nine craft-stick candles with the center shamash positioned higher.",
+     "language": "Uses Hanukkah vocabulary such as menorah, shamash, candle, and flame."
+    },
+    "why": "Constructing a nine-branch menorah with a raised shamash builds cultural awareness, counting accuracy, and spatial alignment.",
+    "desc": "Children will paint a halved white paper plate blue and silver, mount it on a blue cardstock base, decorate with silver star stickers, and glue nine wooden craft-stick candles (positioning the center shamash higher) topped with yellow and orange paper flames.",
+    "supplies": [
+     "White paper plates cut in half",
+     "Non-toxic washable blue and silver tempera paint",
+     "Paintbrushes",
+     "Sponge brushes",
+     "Nine wooden craft sticks per child (one positioned higher to represent the shamash)",
+     "Yellow and orange construction paper for flames",
+     "Blue cardstock for the menorah base",
+     "Silver star stickers",
+     "Child-safe scissors",
+     "Non-toxic liquid glue",
+     "Washable markers",
+     "Shallow paint trays",
+     "Art smocks"
+    ],
+    "img": "../media/activities/winter-holidays/fours_craft2.webp"
+   },
+   {
+    "name": "Kwanzaa Kinara Craft",
+    "dev": {
+     "emotional": "Appreciation for Kwanzaa traditions and family celebrations.",
+     "physical": "Painting craft sticks and assembling paper flames build precision and coordination.",
+     "cognitive": "Follows exact color-order placement: three red left, one black center, three green right.",
+     "language": "Practices Kwanzaa vocabulary including kinara, candle, red, black, and green."
+    },
+    "why": "Arranging the seven colored candles of a kinara strengthens sequencing, counting, and respect for diverse holiday traditions.",
+    "desc": "Children will cut and glue a brown cardstock kinara base onto white cardstock, paint seven wooden craft sticks (three red on the left, one black in the center, three green on the right), and glue yellow and orange construction paper flames on top.",
+    "supplies": [
+     "Brown construction paper or cardstock for the kinara base",
+     "Seven wooden craft sticks per child",
+     "Red, black, and green washable tempera paint (three red candles on the left, one black candle in the center, and three green candles on the right)",
+     "Yellow and orange construction paper for flames",
+     "White cardstock for the background",
+     "Paintbrushes",
+     "Shallow paint trays",
+     "Child-safe scissors",
+     "Non-toxic liquid glue",
+     "Washable markers",
+     "Art smocks"
+    ],
+    "img": "../media/activities/winter-holidays/fours_craft3.webp"
+   }
+  ],
+  "activities": [
+   {
+    "name": "Rr is for Reindeer",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Confidence sorting beginning sounds independently.",
+     "physical": "Handling and sorting picture cards refines finger dexterity.",
+     "cognitive": "Categorizes objects by beginning sound (/r/ vs. not /r/).",
+     "language": "Articulates /r/ words clearly and listens for initial phonemes."
+    },
+    "why": "Sorting picture cards by beginning sound builds phonemic awareness—a key foundation for early reading.",
+    "desc": "Children will identify pictures of objects that begin with the letter R. They will sort illustrated cards into two categories based on whether or not they begin with the letter R.",
+    "supplies": [
+     "Illustrated picture sorting cards (Rr words and non-Rr words)",
+     "Two sorting mats or category cards"
+    ],
+    "img": "../media/activities/winter-holidays/fours_act1.webp"
+   },
+   {
+    "name": "Letter Matching",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Pride in matching uppercase and lowercase pairs accurately.",
+     "physical": "Cutting paper strips and gluing squares strengthen scissor and hand control.",
+     "cognitive": "Matches corresponding uppercase and lowercase alphabet letters.",
+     "language": "Names uppercase and lowercase letters aloud."
+    },
+    "why": "Connecting uppercase and lowercase letters through cut-and-paste reinforces alphabet fluency alongside scissor readiness.",
+    "desc": "Children will practice matching uppercase and lowercase letters using a letter-matching cut-and-paste activity. Each child will receive a strip of paper containing various lowercase letters and a separate worksheet displaying their corresponding uppercase letters. Children will cut out the lowercase letters, identify their uppercase matches, and glue them in the appropriate spaces.",
+    "supplies": [
+     "Uppercase letter matching worksheets",
+     "Lowercase letter paper strips",
+     "Child-safe scissors",
+     "Glue sticks"
+    ],
+    "img": "../media/activities/winter-holidays/fours_act2.webp"
+   },
+   {
+    "name": "Syllable Clap",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Enthusiasm participating in rhythmic word play.",
+     "physical": "Clapping beats and placing pom-poms build rhythmic and fine motor coordination.",
+     "cognitive": "Counts and represents syllables as concrete quantities.",
+     "language": "Develops phonological awareness by breaking spoken words into syllables."
+    },
+    "why": "Clapping and marking syllables helps pre-K learners hear word parts—an essential step toward decoding words.",
+    "desc": "Children will develop phonological awareness by identifying and counting syllables in spoken words. Each child will receive a recording sheet and pom-poms. The teacher will verbally present a word, and children will clap once for each syllable before placing the corresponding number of pom-poms onto their sheets.",
+    "supplies": [
+     "Syllable recording sheets",
+     "Pom-poms"
+    ],
+    "img": "../media/activities/winter-holidays/fours_act3.webp"
+   },
+   {
+    "name": "Reindeer Rhymes",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Delight discovering words that sound alike.",
+     "physical": "Picking up and placing picture cards on antlers builds fine motor precision.",
+     "cognitive": "Identifies and pairs rhyming word families.",
+     "language": "Says rhyming pairs aloud, such as bell/shell and light/night."
+    },
+    "why": "Matching rhyming picture pairs builds phonological sensitivity to ending sounds for reading readiness.",
+    "desc": "Children will match picture rhyming cards and place matching pairs onto laminated deer antlers. Words such as bell, shell, light, and night, etc.",
+    "supplies": [
+     "Laminated deer antler mats",
+     "Illustrated rhyming picture cards (e.g., bell/shell, light/night)"
+    ],
+    "img": "../media/activities/winter-holidays/fours_act4.webp"
+   },
+   {
+    "name": "Decorate the Holiday Tree",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Pride accurately decorating each numbered tree.",
+     "physical": "Placing small ornament cutouts strengthens finger control.",
+     "cognitive": "Builds numeral recognition 1–10 and one-to-one counting correspondence.",
+     "language": "Counts ornaments aloud and names numerals 1 through 10."
+    },
+    "why": "Matching exact ornament counts to numerals 1–10 solidifies one-to-one correspondence and number sense.",
+    "desc": "Children will select numbered tree cutouts 1-10 and decorate each tree with the corresponding number of ornaments.",
+    "supplies": [
+     "Numbered tree cutouts (1–10)",
+     "Paper or plastic ornament cutouts"
+    ],
+    "img": "../media/activities/winter-holidays/fours_act5.webp"
+   },
+   {
+    "name": "Holiday Gift Sorting",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Curiosity comparing and measuring gift boxes.",
+     "physical": "Snapping linking cubes together strengthens finger and hand muscles.",
+     "cognitive": "Practices seriation (smallest to largest), sorting by attributes, and non-standard measurement.",
+     "language": "Uses math vocabulary like smallest, largest, taller, shorter, and how many cubes."
+    },
+    "why": "Ordering, sorting, and measuring gift boxes with linking cubes builds core pre-K measurement and classification skills.",
+    "desc": "Children will arrange picture gift boxes from smallest to largest and sort them according to size, shape, and color. They will then use linking cubes to measure the height of each gift.",
+    "supplies": [
+     "Picture gift box cards in varying sizes, shapes, and colors",
+     "Linking cubes"
+    ],
+    "img": "../media/activities/winter-holidays/fours_act6.webp"
+   },
+   {
+    "name": "Holiday Light Patterns",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Pride designing their own patterned string of lights.",
+     "physical": "Arranging and placing light cutouts builds fine motor precision.",
+     "cognitive": "Identifies, extends, and creates AB, AAB, ABB, and ABC patterns.",
+     "language": "Describes repeating color patterns aloud."
+    },
+    "why": "Extending and inventing multi-part patterns strengthens algebraic thinking and visual logic.",
+    "desc": "Children will use holiday light cutouts to identify and extend AB, AAB, ABB, and ABC patterns. They will create their own string of patterned lights.",
+    "supplies": [
+     "Colorful holiday light cutouts",
+     "Pattern strips or paper string templates"
+    ],
+    "img": "../media/activities/winter-holidays/fours_act7.webp"
+   },
+   {
+    "name": "Fill the Stockings",
+    "group": "Small group",
+    "dev": {
+     "emotional": "Confidence solving hands-on math stories.",
+     "physical": "Moving stocking and toy cutouts builds fine motor control.",
+     "cognitive": "Practices concrete addition and subtraction within ten.",
+     "language": "Explains math thinking using words like add, take away, altogether, and left."
+    },
+    "why": "Acting out addition and subtraction with toy cutouts builds concrete number-operation fluency within ten.",
+    "desc": "Children will use stocking and toy cutouts to solve simple addition and subtraction problems within ten.",
+    "supplies": [
+     "Laminated stocking cutouts",
+     "Toy cutouts",
+     "Simple addition and subtraction prompt cards (within 10)"
+    ],
+    "img": "../media/activities/winter-holidays/fours_act8.webp"
+   }
+  ]
+ }
+];

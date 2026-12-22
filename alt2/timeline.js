@@ -16,14 +16,15 @@ const THEMES = [
   {slug:"personal-hygiene", month:"More Themes", theme:"Personal Hygiene", letter:"Mm", icon:"🧼", week:13, kind:"hygiene"},
   {slug:"being-thankful", month:"More Themes", theme:"Being Thankful", letter:"Nn", icon:"🦃", week:14, kind:"thankful"},
   {slug:"seasonal-changes-winter", month:"More Themes", theme:"Seasonal Changes - Winter", letter:"Pp", icon:"❄️", week:15, kind:"winter"},
-  {slug:"bear-hibernation", month:"More Themes", theme:"Bear Hibernation", letter:"Qq", icon:"🐻", week:16, kind:"bears", song:["../media/songs/bear-hibernation.m4a", "../media/songs/bear-hibernation.mp3"]}
+  {slug:"bear-hibernation", month:"More Themes", theme:"Bear Hibernation", letter:"Qq", icon:"🐻", week:16, kind:"bears", song:["../media/songs/bear-hibernation.m4a", "../media/songs/bear-hibernation.mp3"]},
+  {slug:"winter-holidays", month:"More Themes", theme:"Winter Holidays", letter:"Rr", icon:"🎄", week:17, kind:"winter_holidays"}
 ];
 const OLD_ROOT = /^(director|tour|grows|readiness|week|parent|today|plan|pplan|fridge)(\/|$)/;
 const devHtml = s => s.dev ? `<ul class="dev">${AREAS.filter(([k]) => s.dev[k]).map(([k, l]) => `<li class="d-${k}"><b>${l}</b> <span data-ed="${s.id}|dev-${k}">${esc(s.dev[k])}</span></li>`).join("")}</ul>` : "";
 const esc = s => String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fallPlans = () => window.FALL || [];
 const seasonalPlans = () => window.FALL_SEASONAL || [];
-const KIND_PLANS = {family: () => window.MY_FAMILY || [], wild: () => window.WILD_PETS || [], hygiene: () => window.HYGIENE || [], thankful: () => window.THANKFUL || [], winter: () => window.WINTER || [], bears: () => window.BEARS || []};
+const KIND_PLANS = {family: () => window.MY_FAMILY || [], wild: () => window.WILD_PETS || [], hygiene: () => window.HYGIENE || [], thankful: () => window.THANKFUL || [], winter: () => window.WINTER || [], bears: () => window.BEARS || [], winter_holidays: () => window.WINTER_HOLIDAYS || []};
 function letterPair(raw){
   const letters = String(raw || "").replace(/[^A-Za-z]/g, "");
   if (!letters) return {upper:"", lower:"", html:"", text:""};

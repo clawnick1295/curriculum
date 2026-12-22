@@ -4640,20 +4640,22 @@ window.BEARS=[
     "img": "../media/activities/bears/ones_craft1.webp"
    },
    {
-    "name": "Sleeping Bear in a Cave",
+    "name": "Cotton Ball Polar Bear",
     "dev": {
-     "emotional": "Calm, cozy feeling of a sleeping bear.",
-     "physical": "Gluing builds hand control.",
-     "cognitive": "Places the bear inside the cave.",
-     "language": "Hears sleep, bear, and cave."
+     "emotional": "Pride in a fluffy polar bear.",
+     "physical": "Gluing cotton balls builds hand control.",
+     "cognitive": "Covers the polar bear shape with cotton.",
+     "language": "Hears polar bear, cotton, and fluffy."
     },
-    "why": "Gluing a sleeping bear into a cave connects art with hibernation.",
-    "desc": "With teacher help, children glue the black paper cave onto brown paper. Then they glue the sleeping bear inside the cave.",
+    "why": "Gluing cotton balls onto a polar bear builds fine motor control and winter animal words.",
+    "desc": "",
     "supplies": [
-     "Brown construction paper",
-     "large pre-cut black paper cave",
-     "large printed sleeping bear cutout",
-     "and non-toxic glue sticks"
+     "Printed polar bear template",
+     "white cotton balls",
+     "blue construction paper or cardstock",
+     "non-toxic liquid school glue",
+     "pre-cut black paper nose and eyes",
+     "and art smocks"
     ],
     "img": "../media/activities/bears/ones_craft2.webp"
    },
@@ -4707,7 +4709,7 @@ window.BEARS=[
    },
    {
     "name": "Big Bear, Little Bear",
-    "group": "Large group",
+    "group": "Small group",
     "dev": {
      "emotional": "Interest in comparing the bears.",
      "physical": "Holding cutouts builds hand control.",
@@ -4721,7 +4723,7 @@ window.BEARS=[
    },
    {
     "name": "Put the Bear to Sleep",
-    "group": "Large group",
+    "group": "Small group",
     "dev": {
      "emotional": "Gentle care for a plush bear.",
      "physical": "Patting and tucking build hand control.",
@@ -4837,7 +4839,7 @@ window.BEARS=[
   "activities": [
    {
     "name": "Bear Cave Count",
-    "group": "Large group",
+    "group": "Small group",
     "dev": {
      "emotional": "Pride in getting the count right.",
      "physical": "Placing bears builds hand control.",
@@ -4865,7 +4867,7 @@ window.BEARS=[
    },
    {
     "name": "Hibernating Bear Shape Matching",
-    "group": "Large group",
+    "group": "Small group",
     "dev": {
      "emotional": "Confidence in finding the right shape.",
      "physical": "Placing shapes builds fine motor skills.",
@@ -4879,7 +4881,7 @@ window.BEARS=[
    },
    {
     "name": "Hibernating Bear Sensory Box",
-    "group": "Large group",
+    "group": "Small group",
     "dev": {
      "emotional": "Curiosity about new textures.",
      "physical": "Digging and tucking build hand control.",
@@ -4997,8 +4999,22 @@ window.BEARS=[
   ],
   "activities": [
    {
-    "name": "Feed the Bear – Math",
+    "name": "Find the Letter Q!",
     "group": "Large group",
+    "dev": {
+     "emotional": "Excitement in finding the hidden Q.",
+     "physical": "Moving the tile builds hand control.",
+     "cognitive": "Picks out Q among other letters.",
+     "language": "Names the letter Q."
+    },
+    "why": "Revealing hidden letters with a red tile makes letter recognition a fun search.",
+    "desc": "Children will use a transparent red magnetic tile to reveal blue letters hidden beneath red scribbles. They will search for and identify the letter Q among other letters, strengthening letter recognition, visual discrimination, and fine motor skills through interactive exploration.",
+    "supplies": [],
+    "img": "../media/activities/bears/threes_act4.webp"
+   },
+   {
+    "name": "Feed the Bear – Math",
+    "group": "Small group",
     "dev": {
      "emotional": "Joy in feeding the bear.",
      "physical": "Picking up berries builds hand control.",
@@ -5026,7 +5042,7 @@ window.BEARS=[
    },
    {
     "name": "Preparing for Hibernation – Science",
-    "group": "Large group",
+    "group": "Small group",
     "dev": {
      "emotional": "Confidence in sorting the cards.",
      "physical": "Placing cards builds hand control.",
@@ -5037,20 +5053,6 @@ window.BEARS=[
     "desc": "Children will sort illustrated pictures of bear behaviors into two categories: preparing for hibernation and hibernating. This activity strengthens classification skills and understanding of seasonal animal behaviors.",
     "supplies": [],
     "img": "../media/activities/bears/threes_act3.webp"
-   },
-   {
-    "name": "Find the Letter Q!",
-    "group": "Large group",
-    "dev": {
-     "emotional": "Excitement in finding the hidden Q.",
-     "physical": "Moving the tile builds hand control.",
-     "cognitive": "Picks out Q among other letters.",
-     "language": "Names the letter Q."
-    },
-    "why": "Revealing hidden letters with a red tile makes letter recognition a fun search.",
-    "desc": "Children will use a transparent red magnetic tile to reveal blue letters hidden beneath red scribbles. They will search for and identify the letter Q among other letters, strengthening letter recognition, visual discrimination, and fine motor skills through interactive exploration.",
-    "supplies": [],
-    "img": "../media/activities/bears/threes_act4.webp"
    }
   ]
  },
@@ -5182,7 +5184,7 @@ window.BEARS=[
    },
    {
     "name": "Fill the Bear’s Den – Math",
-    "group": "Large group",
+    "group": "Small group",
     "dev": {
      "emotional": "Pride in solving the problem.",
      "physical": "Adding and removing bears builds hand control.",
@@ -5196,7 +5198,7 @@ window.BEARS=[
    },
    {
     "name": "Hibernation Beginning Sounds – Literacy",
-    "group": "Large group",
+    "group": "Small group",
     "dev": {
      "emotional": "Confidence in finding the right letter.",
      "physical": "Matching cards builds hand control.",
@@ -5210,7 +5212,7 @@ window.BEARS=[
    },
    {
     "name": "A Bear’s Hibernation Journey – Language Development",
-    "group": "Large group",
+    "group": "Small group",
     "dev": {
      "emotional": "Confidence when they tell the story.",
      "physical": "Arranging cards builds hand control.",

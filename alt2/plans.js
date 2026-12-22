@@ -4648,7 +4648,7 @@ window.BEARS=[
      "language": "Hears polar bear, cotton, and fluffy."
     },
     "why": "Gluing cotton balls onto a polar bear builds fine motor control and winter animal words.",
-    "desc": "",
+    "desc": "With teacher help, children spread glue on the polar bear template and press white cotton balls onto it. Then they add the black paper nose and eyes.",
     "supplies": [
      "Printed polar bear template",
      "white cotton balls",
@@ -4657,7 +4657,7 @@ window.BEARS=[
      "pre-cut black paper nose and eyes",
      "and art smocks"
     ],
-    "img": "../media/activities/bears/ones_craft2.webp"
+    "img": "../media/activities/bears/ones_craft2_polar.webp"
    },
    {
     "name": "Finger-Painted Snowy Bear Cave",
@@ -4690,7 +4690,10 @@ window.BEARS=[
     },
     "why": "Finding a hidden bear builds object permanence and early problem-solving.",
     "desc": "Children will search for a plush bear hidden underneath a blanket, developing object permanence and early problem-solving skills.",
-    "supplies": [],
+    "supplies": [
+     "Plush bear",
+     "Blanket"
+    ],
     "img": "../media/activities/bears/ones_act1.webp"
    },
    {
@@ -4704,7 +4707,11 @@ window.BEARS=[
     },
     "why": "Crawling to a pretend cave builds coordination and body awareness.",
     "desc": "Children will crawl or walk toward a pretend bear cave (a blanket draped over a table) and curl up like sleeping bears, strengthening coordination and body awareness. Teachers should shut off the lights and use flashlights.",
-    "supplies": [],
+    "supplies": [
+     "Blanket",
+     "Table",
+     "Flashlights"
+    ],
     "img": "../media/activities/bears/ones_act2.webp"
    },
    {
@@ -4718,7 +4725,9 @@ window.BEARS=[
     },
     "why": "Comparing bear sizes and colors introduces big and small.",
     "desc": "Children will explore bears of two different sizes while the teacher introduces the concepts of big and small. Teachers should print out bears in different colors and sizes and use vocabulary when describing each one.",
-    "supplies": [],
+    "supplies": [
+     "Bear cutouts in different colors and sizes"
+    ],
     "img": "../media/activities/bears/ones_act3.webp"
    },
    {
@@ -4732,7 +4741,11 @@ window.BEARS=[
     },
     "why": "Tucking a plush bear into its cave encourages nurturing and empathy.",
     "desc": "Children will gently pat, cuddle, and tuck plush bears into their pretend caves, encouraging nurturing behaviors and empathy.",
-    "supplies": [],
+    "supplies": [
+     "Plush bears",
+     "Boxes or baskets for caves",
+     "Small blankets"
+    ],
     "img": "../media/activities/bears/ones_act4.webp"
    }
   ]
@@ -4848,7 +4861,10 @@ window.BEARS=[
     },
     "why": "Putting the right number of bears in each cave builds counting and one-to-one correspondence.",
     "desc": "Children will count and place the corresponding number of bears inside each numbered cave, strengthening number recognition, counting skills, and one-to-one correspondence.",
-    "supplies": [],
+    "supplies": [
+     "Numbered cave cards or boxes",
+     "Counting bears"
+    ],
     "img": "../media/activities/bears/twos_act1.webp"
    },
    {
@@ -4862,7 +4878,11 @@ window.BEARS=[
     },
     "why": "Pretending to hibernate under the tables makes the idea of winter rest come alive.",
     "desc": "Explain to students how a bear prepares and what happens when they hibernate. Then have students then act it out but giving all children 30 sec. to run around the room and collect 3 things they would like to hibernate with. Then have them all hide under the tables with flashlights and lights off and pretend to sleep. After a few seconds turn on the light and say “it’s spring time, time to wake up”!",
-    "supplies": [],
+    "supplies": [
+     "Three small items per child",
+     "Flashlights",
+     "Tables"
+    ],
     "img": "../media/activities/bears/twos_act2.webp"
    },
    {
@@ -4876,7 +4896,10 @@ window.BEARS=[
     },
     "why": "Matching shapes on a hibernating bear builds shape recognition and visual discrimination.",
     "desc": "Children will match shape cutouts to the corresponding shapes displayed on laminated hibernating bears, strengthening shape recognition, visual discrimination, and fine motor skills.",
-    "supplies": [],
+    "supplies": [
+     "Shape cutouts",
+     "Laminated bears with shapes"
+    ],
     "img": "../media/activities/bears/twos_act3.webp"
    },
    {
@@ -4890,7 +4913,13 @@ window.BEARS=[
     },
     "why": "Exploring a forest sensory bin and tucking in a bear builds sensory awareness and imaginative play.",
     "desc": "Children will explore a sensory bin made from recycled cardboard and filled with dried leaves, large pinecones, and a pretend bear cave. They will explore different textures and tuck a toy bear inside the cave to hibernate, encouraging sensory exploration, vocabulary development, and imaginative play under teacher supervision.",
-    "supplies": [],
+    "supplies": [
+     "Cardboard bin",
+     "Dried leaves",
+     "Large pinecones",
+     "Pretend cave",
+     "Toy bear"
+    ],
     "img": "../media/activities/bears/twos_act4.webp"
    }
   ]
@@ -5009,7 +5038,10 @@ window.BEARS=[
     },
     "why": "Revealing hidden letters with a red tile makes letter recognition a fun search.",
     "desc": "Children will use a transparent red magnetic tile to reveal blue letters hidden beneath red scribbles. They will search for and identify the letter Q among other letters, strengthening letter recognition, visual discrimination, and fine motor skills through interactive exploration.",
-    "supplies": [],
+    "supplies": [
+     "Transparent red magnetic tiles",
+     "Sheets with blue letters under red scribbles"
+    ],
     "img": "../media/activities/bears/threes_act4.webp"
    },
    {
@@ -5023,7 +5055,11 @@ window.BEARS=[
     },
     "why": "Feeding the bear the right number of pretend berries builds counting and one-to-one correspondence.",
     "desc": "Children will select a numbered card and feed the bear the corresponding number of pretend berries, strengthening number recognition, counting, and one-to-one correspondence.",
-    "supplies": [],
+    "supplies": [
+     "Numbered cards",
+     "Pretend berries",
+     "Bear picture or container"
+    ],
     "img": "../media/activities/bears/threes_act1.webp"
    },
    {
@@ -5037,7 +5073,12 @@ window.BEARS=[
     },
     "why": "Placing a bear inside, beside, or behind a cave builds position words children use every day.",
     "desc": "Children will position bear cutouts inside, outside, beside, behind, and in front of a pretend cave, developing positional vocabulary and listening comprehension. When each child had a turn, have them act out the positions/preppositions themselves by “hibernating” underneath the table, on top of the carpet, beside a chair",
-    "supplies": [],
+    "supplies": [
+     "Bear cutouts",
+     "Pretend cave",
+     "Table",
+     "Chairs"
+    ],
     "img": "../media/activities/bears/threes_act2.webp"
    },
    {
@@ -5051,7 +5092,10 @@ window.BEARS=[
     },
     "why": "Sorting bear behaviors builds classification skills and understanding of seasonal changes.",
     "desc": "Children will sort illustrated pictures of bear behaviors into two categories: preparing for hibernation and hibernating. This activity strengthens classification skills and understanding of seasonal animal behaviors.",
-    "supplies": [],
+    "supplies": [
+     "Bear behavior cards",
+     "Two sorting mats"
+    ],
     "img": "../media/activities/bears/threes_act3.webp"
    }
   ]
@@ -5179,7 +5223,11 @@ window.BEARS=[
     },
     "why": "Carrying a counting bear on a spoon along a path builds balance and concentration.",
     "desc": "Children will be grouped into 2 groups and one by one will carry a spoon with a counting bear on it while following a taped pathway on the floor until they reach the finish line (bear cave), strengthening balance, coordination, body control, and concentration.",
-    "supplies": [],
+    "supplies": [
+     "Spoons",
+     "Counting bears",
+     "Floor tape"
+    ],
     "img": "../media/activities/bears/fours_act1.webp"
    },
    {
@@ -5193,7 +5241,11 @@ window.BEARS=[
     },
     "why": "Adding and removing counting bears from a den makes addition and subtraction hands-on.",
     "desc": "Children will use counting bears to solve simple addition and subtraction problems within five by adding or removing bears from a pretend den.",
-    "supplies": [],
+    "supplies": [
+     "Counting bears",
+     "Pretend den",
+     "Number or problem cards"
+    ],
     "img": "../media/activities/bears/fours_act2.webp"
    },
    {
@@ -5207,7 +5259,10 @@ window.BEARS=[
     },
     "why": "Matching hibernation pictures to beginning letters connects sounds to letters for reading.",
     "desc": "Children will identify illustrated vocabulary cards featuring words such as bear, cave, snow, hibernation, and den, then match each picture to its corresponding beginning letter.",
-    "supplies": [],
+    "supplies": [
+     "Picture vocabulary cards",
+     "Beginning-letter cards"
+    ],
     "img": "../media/activities/bears/fours_act3.webp"
    },
    {
@@ -5221,7 +5276,9 @@ window.BEARS=[
     },
     "why": "Putting hibernation cards in order builds sequencing and storytelling.",
     "desc": "Children will arrange illustrated hibernation cards in chronological order and describe each stage using the words first, next, then, and last, strengthening sequencing, oral language, and comprehension skills.",
-    "supplies": [],
+    "supplies": [
+     "Hibernation sequence cards"
+    ],
     "img": "../media/activities/bears/fours_act4.webp"
    }
   ]
